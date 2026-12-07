@@ -50,24 +50,44 @@
           ]
         },
         {
-          "name": "Chapter 1: The Storm — Played",
+          "name": "Chapter 1: The Storm — Playable Reconstruction",
           "headers": [
-            "Maps (geography only)",
-            "Historical Position"
+            "Adventure at a Glance",
+            "Map and Coastal Features",
+            "S1 — A Harbor in Crisis (NEW)",
+            "S2 — The Wreck and the Survivors (NEW)",
+            "S3 — Teeth in the Foam (OPTIONAL NEW ENCOUNTER)",
+            "S4 — Arrival and First Choices (NEW)",
+            "S5 — Ledger House: The Campaign's Base",
+            "Results, Awards and Canon Separation"
           ]
         },
         {
-          "name": "Chapter 2: Bellweather — Current Hub",
+          "name": "Chapter 2: Bellweather — Adventure Hub and City Key",
           "headers": [
-            "Maps (geography only)",
-            "Current Conditions"
+            "Running Bellweather",
+            "City and Ledger House Maps",
+            "B1 — Ledger House",
+            "B2 — Market and The Spare Button",
+            "B3 — Blackstone Temple",
+            "B4 — Kellan's Well",
+            "B5 — Koven House / Cardon Weavehouse",
+            "B6 — Other Districts and Sites",
+            "City Response and Changing Control"
           ]
         },
         {
-          "name": "Chapter 3: The Slums — Played",
+          "name": "Chapter 3: The Slums — Jord's Lost Strongbox",
           "headers": [
-            "Maps (geography only)",
-            "Historical Position"
+            "Adventure at a Glance",
+            "Map and Key Conversion",
+            "S1 — The Missing Wagon (NEW)",
+            "S2 — Back Lane and Hoofprints (NEW)",
+            "S3 — Temporary Animal Pen (NEW)",
+            "S4 — The Strongbox Cache (NEW)",
+            "S5 — Street Witnesses (NEW)",
+            "S6 — Exit and the Merchant's Promise (NEW)",
+            "Aftermath and Editorial Gaps"
           ]
         },
         {
@@ -395,12 +415,22 @@
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 1: The Storm — Played",
+          "name": "Chapter 1: The Storm — Playable Reconstruction",
           "entries": [
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "Adventure at a Glance",
+              "entries": [
+                "{@b STATUS:} ORIGINAL PLAYED FACTS: the campaign begins during a severe storm; the adventurers arrive in Bellweather, and Ledger House becomes their base. Specific identities, room placements, timing and most hazards were not preserved. Material labeled NEW is an optional standalone adaptation, not a claim about the original table.",
+                "{@b LEVEL / GROUP:} Intended for an opening party at level 3. For fewer than four PCs, reduce simultaneous hazards and omit optional foes. For six PCs, let them divide responsibilities during the rescue.",
+                "{@b GOAL:} Survive a coastal storm, rescue stranded people, find shelter, and reach Ledger House. There is no mandatory battle.",
+                "{@b ADVENTURE CLOCK:} Storm intensifies over approximately 6 rounds of action during the rescue. This is a scene clock, NOT an invented campaign-wide deadline. Track people in danger; describe every escalation before applying it.",
+                "{@b RUN ORDER:} S1 breaking storm → S2 wreckage and rescue → S3 optional beached predators → S4 City Gate arrival → S5 Ledger House. With interaction and party introduction this is 2–3 hours of play, but the scenario can run shorter depending on player choices."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Map and Coastal Features",
               "entries": [
                 {
                   "type": "gallery",
@@ -417,26 +447,91 @@
                       "height": 1363
                     }
                   ]
-                }
+                },
+                "{@b ART LIMIT:} The inherited Storm image is an unkeyed reference, not an accurately labeled five-foot encounter map. S1–S5 are scene labels rather than claims of existing grid coordinates. Keep the rescue footprint compact, typically 10×16 squares of reachable dock and shallow water, if combat minis are used.",
+                "{@b WEATHER (NEW):} Wind makes unattended light sources unreliable, crashing surf obscures speech beyond 30 feet, and loose rope and debris count as difficult terrain where shown. Any character with a plausible idea can mitigate or bypass these issues. Do not invent automatic exhaustion or drowning rules."
               ]
             },
             {
               "type": "entries",
-              "name": "Historical Position",
+              "name": "S1 — A Harbor in Crisis (NEW)",
               "entries": [
+                "{@b READ ALOUD:} {@i Thunder rolls over the dark water. The harbor lights disappear behind sheets of rain, and somewhere ahead a wooden hull strikes stone with a sound that carries even through the wind. Shapes move on the broken deck. A final mooring line is beginning to tear.}",
+                "{@b WHAT IS HAPPENING:} A small coastal craft has struck the harbor edge. Two people cling to wreckage; a third is caught under a spar near the waterline. The weather is dangerous, but they are conscious and can communicate.",
+                "{@b INTERACTION:} PCs can command the survivors to hold position, throw lines, stabilize a floating plank, go into the surf, or enlist bystanders. Clever magic works on its actual rules. No one needs to succeed at every roll.",
+                "{@b CHECKS:} DC 10 Wisdom (Perception) to notice the trapped survivor amid spray. DC 12 Strength (Athletics) to keep hold of a rescue line in the surf; an ally assisting with good footing can Help. Missing either check costs one rescue round and visibly worsens the scene, rather than magically dropping a character to zero HP.",
+                "{@b CONSEQUENCE:} At the end of round 3, the trapped person's head begins to dip under the wash; at the end of round 6, the wreck shifts and the trapped person loses their grip unless already secured or another credible solution intervenes. This is a NEW optional scene clock, not historical canon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S2 — The Wreck and the Survivors (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i The broken vessel rocks against the stone. Its cargo nets are tangled around a battered mast. Between flashes of lightning you can see a narrow route across the deck, a loose barrel rolling toward the edge, and a sailor pinned beneath the spar.}",
+                "{@b FEATURES:} Cargo net 10 feet long, an accessible railing and two broken spars. The trapped sailor requires removing a beam: DC 13 Athletics or a lever and two hands. The other survivors can climb a rope on their own once secured; direct them if no PC leads.",
+                "{@b NONCOMBAT DECISIONS:} Do they rescue the trapped sailor, stabilize the vessel, secure supplies, or split up? A free hand, a boat hook or a spell that controls water can matter. If the wreck breaks up before everyone is clear, the group can still make one final recovery attempt from shore.",
+                "{@b PAYOFF:} Survivors can tell the party where to find shelter and recommend Ledger House; they know ordinary harbor rumors, not the Radiant Well or Crown secrets. A recovered travel chest contains mundane blankets and a damaged harbor chart, not a hidden magic item."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S3 — Teeth in the Foam (OPTIONAL NEW ENCOUNTER)",
+              "entries": [
+                "{@b TRIGGER:} Only if the DM wants a brief opening combat and the characters enter the shallow wreck zone while blood or food spills attract predators. Otherwise omit. This is explicitly NOT a played event.",
+                "{@b ENEMIES:} Two {@creature Giant Crab|XMM} creatures, approaching separately through reachable water. For a small or wounded party use one. They are animals seeking food, not agents of any faction.",
+                "{@b ARENA:} A 12×14-square strip, with 4–6 shallow-water squares at the edge and three pieces of large driftwood for cover. Their Claw attacks and grapples matter because of nearby surf, but PCs can retreat to shore.",
+                "{@b TACTICS:} A crab grasps exposed food or the nearest target and withdraws toward water rather than fighting to its death. Driving both off counts as resolution. Avoid surprising the players with unseen additional predators."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S4 — Arrival and First Choices (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Beyond the harbor wall, the city lights spread uphill through the rain. The sound of the storm fades behind busy gates, narrow streets and voices arguing over shelter. Whatever brought you here, you have arrived in a city that is trying to carry on.}",
+                "{@b LOCALS:} A gate watchman asks whether the rescued survivors need a healer. A dock worker can direct them toward a temple, public lodging, market stalls, or Ledger House. Neither is named in surviving canon; use descriptions instead of silently adding permanent NPCs.",
+                "{@b PLAYER AGENCY:} PCs can seek healing, make a report, question locals, sell mundane salvage or follow the survivors' suggestion. Consequences are modest and social. Do not force everyone to Ledger House at the same time."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S5 — Ledger House: The Campaign's Base",
+              "entries": [
+                "{@b READ ALOUD:} {@i Warm light spills from a building whose doorway shows the wear of years of ordinary visitors. Inside, conversation pauses long enough to make room for soaking travelers. A well-kept collection of books shares space with practical tables and a place to rest.}",
+                "{@b BRAKKUS:} Brakkus Ledgerhelm is a Devotion Paladin of Oghma and the proprietor/leader of Ledger House. He values useful knowledge and deeds, and may offer a place to dry off and introductions, not a prewritten oath of allegiance.",
+                "{@b QUESTIONS HE CAN ANSWER:} Where the market, Temple and poorer wards lie; who can offer work; and general civic life. The later Crown takeover has not happened at this time; do not reveal details as though he has future knowledge.",
+                "{@b END:} The PCs have a believable shared starting point. Ask the players where they go next; the Slums/Jord and Blackstone Temple are established future developments, not automatic teleports."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Results, Awards and Canon Separation",
+              "entries": [
+                "{@b IF ALL RESCUED:} The party earns a reputation among a handful of local sailors and has a personal reason to return to the harbor. If some are lost, note who and why rather than substituting a fixed 'success' ending.",
+                "{@b REWARD (NEW):} Rescued sailors contribute 15 gp in total or practical supplies if grateful and able; the DM can omit this optional reward without affecting the campaign's established treasure.",
+                "{@b LEVELING:} The next actual played milestone is level 4 after Blackstone Temple. Do not mandate an unrelated level-up here.",
                 "The campaign opened with the storm and the adventurers' arrival around Bellweather. Ledger House became the party's home base.",
-                "The old playable encounter outline is archived. It does not imply every originally drafted beat occurred."
+                "The old playable encounter outline is archived. It does not imply every originally drafted beat occurred.",
+                "{@b PUBLICATION GAP:} Storm map needs actual keyed illustrated DM/player forms. This chapter's narrative is executable without grid mapping, but its art does not yet meet the full standard."
               ]
             }
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 2: Bellweather — Current Hub",
+          "name": "Chapter 2: Bellweather — Adventure Hub and City Key",
           "entries": [
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "Running Bellweather",
+              "entries": [
+                "{@b STATUS:} Bellweather is an active Sword Coast city in Faerûn. The physical locations are established, but much of their business and occupation changes over the campaign. This hub is NOT a single linear adventure.",
+                "{@b TIMELINE:} In Chapters 1–5 the former Council still governs. After Chapter 6 the Council has sold the city and departed; Crown officers control Koven House. Never introduce Crown administration to early scenes by accident.",
+                "{@b PREPARATION:} The approved October 15, 2026 Crown-era city map is a stable geographic reference; political labels on the map may reflect a LATER period than an early adventure scene.",
+                "{@b HOW TO USE:} Once PCs name a destination, open its B-numbered entry and offer two or three actionable options. Consult the relevant later chapter for full encounters, not a generic random-encounter roll."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "City and Ledger House Maps",
               "entries": [
                 {
                   "type": "gallery",
@@ -469,8 +564,66 @@
             },
             {
               "type": "entries",
-              "name": "Current Conditions",
+              "name": "B1 — Ledger House",
               "entries": [
+                "{@b DESCRIPTION:} A practical gathering place, refuge and information hub presided over by Brakkus Ledgerhelm.",
+                "{@b INTERACTIONS:} Ask Brakkus about recorded history, find a safe place to compare evidence, leave a message for another party member, or discuss an ethical dilemma. He speaks plainly and responds to observed behavior.",
+                "{@b WHAT BRAKKUS KNOWS:} He serves Oghma. He knows Aaron is a dhampir by the time of the played Weavehouse arc, and promised not to reveal it. He knows only folklore about old Bellweather's magic, NOT the exact identity or workings of the Radiant Well.",
+                "{@b CONTINUITY:} Later Bishop Brann and Brakkus help coordinate resistance/information sharing against the Crown, but that organization is not already fully formed during the opening."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B2 — Market and The Spare Button",
+              "entries": [
+                "{@b DESCRIPTION:} Mixed city traders and stalls. Edda Pell, a half-orc shopkeeper at The Spare Button, is a canon merchant; her Irish-accented delivery was established in actual play.",
+                "{@b INTERACTIONS:} Trade equipment, learn gossip, investigate missing goods or negotiate for odd items. Refer to Appendix J for item availability and inventory. Do not silently restock Pepper's purchased camera.",
+                "{@b TIMELINE:} Pepper's unhappy interaction with Edda and subsequent report to Koven House belong in Chapter 6, after the Crown takeover."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B3 — Blackstone Temple",
+              "entries": [
+                "{@b DESCRIPTION:} Religious and civic refuge associated with Bishop Brann. It is also the site of a played captive-rescue adventure.",
+                "{@b INTERACTIONS:} Request aid, follow the trail of missing caretakers, inspect the reliquary or seek trusted counsel. Bishop Brann does not automatically know every enemy plot.",
+                "{@b ADVENTURE:} Chapter 4 gives a complete playable reconstructed rescue; its canon outcomes establish seven people freed."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B4 — Kellan's Well",
+              "entries": [
+                "{@b DESCRIPTION:} The canal and box-top gallery form the tactical core of a past Iron Covenant mission.",
+                "{@b INTERACTIONS:} Investigate activity, infiltrate by water or gallery, try to prevent alarms, parley with Noren Vale. The only necessary historical result for canon mode is that Noren disclosed a coming Crown takeover; his death happened later.",
+                "{@b ADVENTURE:} Chapter 5, with separate DM/player canal maps."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B5 — Koven House / Cardon Weavehouse",
+              "entries": [
+                "{@b DESCRIPTION:} An industrial site that becomes an instrument of Crown labor control. It has visitor reception, guards, labor dormitories and Jaroood's private office.",
+                "{@b TIMELINE:} In Chapter 6, Crown officers detain Pepper; Chapters 7–8 follow the rescue and first Crown contract. The original pre-Crown uses remain partly unspecified.",
+                "{@b ADVENTURE:} Chapter 7 retains a 12-room site key and the Weavehouse rescue."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B6 — Other Districts and Sites",
+              "entries": [
+                "{@b PLACES:} Marren Library, Paden Square, Storen Gate, Valen Cemetery, Maren Isle, southern ruins, and Varen Keep remain legitimate sites. Consult the gazetteer for maps and what is or is not actually established.",
+                "{@b THE RADIANT WELL:} Real below the surface and DM-only. Do not present it on early player-facing descriptions or reveal its purpose without established investigation.",
+                "{@b GEOGRAPHY:} Savin's Keep is an island fort guarding the harbor; it is NOT Varen Keep, and the ancient tunnels leading there begin near the Coast Road."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "City Response and Changing Control",
+              "entries": [
+                "{@b ORDINARY PEOPLE:} Shopkeepers, guards, worshippers and laborers react according to their goals and direct knowledge. A reported crime triggers inquiry, not an omniscient faction alert.",
+                "{@b BEFORE TAKEOVER:} The Council can commission jobs, make Pepper's initial sentence, and pay wages. The Council later departs voluntarily after selling Bellweather.",
+                "{@b AFTER TAKEOVER:} Koven House becomes royal administration. Bishop Brann refuses a payout, Brakkus maintains Ledger House, and they quietly seek information. The Crown is capable of real civic defense and also severe coercion.",
                 "Use the approved Crown-era Bellweather map, including the established South Ward, Maren Isle, surrounding geography and existing landmarks. Do not redraw its basic geography.",
                 "Crown authority operates through Koven House. Ledger House is independently run by Brakkus. Shops and citizens have their own lives and may have differing reactions to the takeover.",
                 "A building shown on an old map remains a location; its former proposed owners, occupants and encounter scripts do not.",
@@ -480,12 +633,22 @@
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 3: The Slums — Played",
+          "name": "Chapter 3: The Slums — Jord's Lost Strongbox",
           "entries": [
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "Adventure at a Glance",
+              "entries": [
+                "{@b PLAYED FACTS:} The party helped traveling trader Jord retrieve a lost strongbox and horse. Jord promised a discount. The historic record does NOT preserve the exact means of theft, original enemies, or room order.",
+                "{@b RECONSTRUCTION:} The S-key scenes, NPCs besides Jord, and hazards below are NEW playable options for another DM, not claims of what occurred at the original table.",
+                "{@b GOAL:} Track down the missing horse and strongbox in Bellweather's poorer ward. This is a level-3 urban exploration/investigation; 2–3 hours if PCs question, explore, and negotiate.",
+                "{@b SETUP:} Jord explains that the horse and strongbox disappeared while he stopped to make a delivery. He genuinely wants his goods, and does not expect the party to know his future interests.",
+                "{@b RESOLUTION ROUTES:} Find the horse by tracks or local testimony, discover the box's location separately, negotiate with people who have it, or recover it by stealth. The mystery has no mandatory lockpick or mandatory fight."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Map and Key Conversion",
               "entries": [
                 {
                   "type": "gallery",
@@ -657,15 +820,80 @@
                       }
                     }
                   ]
-                }
+                },
+                "{@b MAP-KEY NOTE:} The original map contains six geometrically identified areas. This reconstruction refers to those as S1–S6 in sequence for usability. These are editorial narrative assignments, not officially printed labels on the inherited artwork.",
+                "{@b FOR REUSE:} The existing Slums map is a tactical resource, and individual street segments are small enough for an encounter. Its exact building uses were not historically preserved. Another DM can place S1–S6 scene tokens on the associated existing six map regions before play."
               ]
             },
             {
               "type": "entries",
-              "name": "Historical Position",
+              "name": "S1 — The Missing Wagon (NEW)",
               "entries": [
+                "{@b READ ALOUD:} {@i A wagon stands crooked beside a muddy lane, one harness strap cut. Fresh hoofprints disappear among boot marks, and a traveling merchant is checking the cargo lashings with increasing irritation.}",
+                "{@b JORD:} Welcoming but shrewd, quick to recognize useful problem-solvers. He tells the PCs what he actually knows: the animal and one locked strongbox are missing. He will not falsely identify a thief.",
+                "{@b CLUES:} DC 12 Wisdom (Survival) follows hoofprints to S2. DC 12 Intelligence (Investigation) identifies that the harness strap was cut after the wagon stopped, suggesting a hurried removal. PCs can also ask nearby residents without rolling.",
+                "{@b WHAT CHANGES:} If characters spread out to question locals, give each a distinct clue instead of forcing multiple identical checks."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S2 — Back Lane and Hoofprints (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A narrow passage runs between cramped buildings. Old rain has filled the ruts, but a fresh trail of hoof-shaped impressions ends where the lane opens into a tiny courtyard.}",
+                "{@b CLUES:} Tracks lead to an animal pen at S3. Someone dragged a heavy box farther toward S4. Both trails are visible to anyone examining the muddy crossroads carefully; a check only tells the players which track is fresher.",
+                "{@b HAZARD:} A loose plank over a runoff channel will not support a rushing Medium creature. DC 11 Dexterity saving throw to avoid a fall if sprinting across without looking; a fall costs movement and makes a loud splash, not automatic injury.",
+                "{@b ACCESS:} The party may enter S3, investigate S4, or follow the shouts from S5. Nothing locks them into an order."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S3 — Temporary Animal Pen (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Behind a loose gate, a nervous horse stamps beside a stack of feed sacks. The animal's tack matches the broken harness left at the wagon.}",
+                "{@b WHO IS HERE:} A young stable helper hired for a few coins to watch the horse. The helper does not know Jord and believes someone will collect it. Do not invent a new permanent criminal organization.",
+                "{@b OPTIONS:} Offer payment, show proof of ownership, calm the horse with DC 10 Wisdom (Animal Handling), or leave with the horse before the watcher reacts. The helper is reluctant to fight and prioritizes getting paid.",
+                "{@b CONSEQUENCE:} Recovering the horse does not automatically reveal the strongbox. If the helper trusts the party, they mention seeing the carrier go toward S4."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S4 — The Strongbox Cache (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A shuttered storeroom smells of damp timber and lamp oil. A small iron-bound chest sits half-hidden beneath folded canvas, its lock intact.}",
+                "{@b OCCUPANTS:} Two {@creature Bandit|XMM} opportunists (replace with ordinary noncombat locals if the table prefers a negotiation scene). They have found a lockbox and are trying to discover whether it has a worthwhile buyer.",
+                "{@b NEGOTIATION:} Each would accept 10 gp and promise not to touch the merchant again. A successful DC 13 Charisma (Persuasion) can reduce the total demand to 10 gp. Intimidation is possible but creates future resentment; the bandits do not have reinforcements on a scripted timer.",
+                "{@b STEALTH:} An unlocked rear service window offers an alternate approach. If the PCs retrieve the box quietly, no confrontation is necessary. Force only the checks justified by circumstances.",
+                "{@b COMBAT:} Small room, approximately 8×10 squares. Bandits flee or surrender when one is badly hurt. Their motive is profit, not martyrdom.",
+                "{@b REWARD:} The chest belongs to Jord, contents unchanged and not silently distributed to PCs. Returning it fulfills the job."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S5 — Street Witnesses (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i People have gathered where a cartwheel blocks part of the lane. Their argument stops when newcomers approach, then resumes in lower voices.}",
+                "{@b WHAT THEY KNOW:} One resident saw a horse led toward S3; another heard a heavy chest dragged toward S4. They offer those facts if treated decently, or can be persuaded with DC 12 Charisma (Persuasion) if initially suspicious.",
+                "{@b PLAYER CHOICE:} A helpful PC can move the cart, mediate the dispute or trade a favor for information. This scene provides a noncombat way forward if tracks are lost."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S6 — Exit and the Merchant's Promise (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Jord looks over the recovered goods, rests a hand on the horse's neck, and gives the group an assessing smile. 'You could have walked past. Most people would have.'}",
+                "{@b RESOLUTION:} If the horse and strongbox return, Jord promises a merchant's discount in future dealings. Its exact rate is not established here and should not be retroactively priced without DM approval.",
+                "{@b PARTIAL RESULTS:} Horse only, box only or a box sold to a third party lead to follow-up choices, not an automatic quest failure.",
+                "{@b CANON BRIDGE:} In the original campaign, both items were recovered and Jord became a recurring friendly merchant. His long-game secret motivations and later acquisition of a Hat of Disguise remain DM-only."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Aftermath and Editorial Gaps",
+              "entries": [
+                "{@b BRANCHES:} PCs can make allies among residents, negotiate without violence, or earn distrust through force. Do not manufacture recurring villains without actual future use.",
                 "The party's earlier city exploration included the Slums; what was formerly the Slums is reflected in the South Ward of the approved city map.",
-                "The party helped traveling merchant Jord recover a strongbox and missing horse; his promised discount remains. Previous unplayed encounters are archived."
+                "The party helped traveling merchant Jord recover a strongbox and missing horse; his promised discount remains. Previous unplayed encounters are archived.",
+                "{@b PUBLISHING GAP:} Six scene keys and cross-branches are runnable, but the inherited art still lacks matching S-number labels. An independent DM needs a prepared overlay or replacement map for a final illustrated edition."
               ]
             }
           ]
