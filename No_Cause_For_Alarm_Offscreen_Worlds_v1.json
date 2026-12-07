@@ -33,6 +33,15 @@
       },
       "contents": [
         {
+          "name": "Start Here — Offscreen Worlds NCFA",
+          "headers": [
+            "Status and the Next Table Scene",
+            "Chronological Played Record",
+            "Canonical Authority and Editorial Status",
+            "How to Navigate This Editorial Edition"
+          ]
+        },
+        {
           "name": "Campaign Guide — Current Canon",
           "headers": [
             "Authority and Preparation",
@@ -259,6 +268,17 @@
             "Retained Locations",
             "Weavehouse Prep Checklist (Original)"
           ]
+        },
+        {
+          "name": "Appendix: Offscreen Worlds Adventure Standard v1.0",
+          "headers": [
+            "Adventure Manuscript",
+            "Illustrated Map System",
+            "Interaction and Encounter Design",
+            "Art, Handouts and Treasure",
+            "Publication Quality Gate",
+            "Reference Benchmarks"
+          ]
         }
       ]
     }
@@ -268,6 +288,53 @@
       "id": "NCFA-CrownMagicPeople",
       "source": "NCFAP",
       "data": [
+        {
+          "name": "Start Here — Offscreen Worlds NCFA",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Status and the Next Table Scene",
+              "entries": [
+                "{@b SOURCE STATUS:} OFFSCREEN WORLDS EDITORIAL EXERCISE v1.0, based on the played-campaign ledger through NCFA v5.60. The old repository is untouched. This is an independent homebrew import (source NCFAP), not a finished published book.",
+                "{@b RESUME:} Session 8 begins in Savin's Keep L1 Fallen Court. The party heard 'Who comes to relieve us?' and has NOT answered. The speaker's identity and motives are not established. Do not turn a guessed identity into canon.",
+                "{@b PARTY:} Six level-5 PCs: Jarrock, Aaron, Arunum, Pepper, Detritus, and Danielle's Tabaxi Druid. Confirm the Druid's name and everyone’s current resources from actual sheets, not by assuming the original prep was played.",
+                "{@b HIATUS:} Campaign paused for Texas Tech winter break, with spring classes resuming January 13, 2027. No next session date was confirmed.",
+                "{@b CURRENT PLAYABLE CHAPTER:} Savin's Keep Session 8, which includes incomplete but preserved prep; this editorial edition is not final playtested content."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Chronological Played Record",
+              "entries": [
+                "{@b Earlier arc:} Storm arrival and Ledger House; Slums and Jord’s strongbox/horse; Blackstone Temple rescue; Kellan's Well; Noren's death and the Council departure; Pepper detained by the Crown; Bishop Brann and Brakkus's evolving role.",
+                "{@b Session 5:} Cardon Weavehouse infiltration using disguises, unexpected guard argument, Pepper's false-prisoner insertion and Fire Bolt hole, Arunum's steak ruse, Aaron and invisible Detritus at a window.",
+                "{@b Session 6:} Captain fought first; Jarrock fell twice; Elowen supplied healing; Earth Elemental and Gargoyle HP reduced by the DM; file records burned; Jarrock and Aaron left Iron Covenant mark as a deliberate false lead; Elowen returned to Tulcornix. Crown has no known evidence of PC involvement.",
+                "{@b Session 7:} Three-hour approach. Wolf-form Werewolf and two Wolves moved to barracks/watch room; ancient watch order found there. Improvised DC 10 Survival checks passed. Party took refuge in side chamber when floodwater was roughly three feet. Roper was ensnared and Aaron used Cloud of Daggers during the Harpy/Roper battle. Party reached Savin's Keep, gasped at the question and made no response. No treasure found in tunnels.",
+                "{@b Pepper:} Bought one Polaroid camera and one ten-shot film pack from Jord. Inventory was reduced in the canonical shop ledger."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Canonical Authority and Editorial Status",
+              "entries": [
+                "{@b PLAYED:} Actual reported player choices and DM rulings override any unused text. Past chapters preserve history, not scripts to replay.",
+                "{@b PREPARED:} An unplayed scene, room key or treasure placement is a provisional DM plan, not evidence that the party discovered or received it.",
+                "{@b OPEN:} Future-location entries are placeholders, not printable adventures. Do not invent NPCs, magic items, secrets or fixed outcomes to fill them.",
+                "{@b CONFLICT RULE:} Played sessions > explicit DM decisions > approved geography and room keys > unplayed plans. Preserve discrepancies as open issues rather than quietly retconning.",
+                "{@b ASSETS:} Existing images still link to the original repository, which must remain online until their files are migrated. A map URL is not proof of final publishing-quality cartography."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "How to Navigate This Editorial Edition",
+              "entries": [
+                "Read the active session overview, then the keyed location (matching map labels) and its nearby environmental, monster, reward and consequence rules.",
+                "DM maps show room IDs and hidden features. Tactical player maps preserve the geometry without DM-only information. In-world handouts are different documents, may be incomplete and should contain only justified player knowledge.",
+                "For all content, read 'PRODUCTION GAPS' and do not call it run-ready until mandatory unresolved elements and a simulated table pass are completed."
+              ]
+            }
+          ]
+        },
         {
           "type": "section",
           "name": "Campaign Guide — Current Canon",
@@ -4412,6 +4479,67 @@
               "entries": [
                 "Complete the Weavehouse map and rooms, worker and guard routines, Jaroood's precise role, bureaucracy and debt process, Elowen's situation, exact DCs, finite encounter rosters, possible rescue paths, Brakkus/Aaron conversation, and what the familiar can plausibly observe.",
                 "Cold-playtest the material, identify information the DM would reach for, and make it instantly accessible without changing the established comprehensive prep method."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Appendix: Offscreen Worlds Adventure Standard v1.0",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Adventure Manuscript",
+              "entries": [
+                "State premise, level, stakes and objectives; relevant canon background; NPC motivations and knowledge; run order; room/general features; clear transitions; keyed scenes; treasure/clues; alternative solutions; consequences and endings.",
+                "Each keyed area should contain enough to run it: where it connects, what players perceive, physical interactables, creature behavior, triggers, checks, discoveries and downstream developments. Gameplay density comes from choices, not from elapsed in-world days.",
+                "Separate played canon, original prep and unresolved future decisions."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Illustrated Map System",
+              "entries": [
+                "{@b IN-WORLD INTELLIGENCE:} Handouts resemble documents the characters actually receive. May show imperfect information but should enable decisions.",
+                "{@b DM TACTICAL:} Illustrated architecture, terrain and furnishings on true five-foot squares with numbered rooms and explicit stair/floor links. Feature/monster labels should match the text.",
+                "{@b PLAYER TACTICAL:} Identical physical map without secrets or DM-only markers, not a copy of the in-world handout.",
+                "One sheet may include several floors or insets when connections are identified. The 36×48 battle mat is the available capacity, not a mandatory encounter footprint. Smaller fights should occupy suitably compact terrain."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Interaction and Encounter Design",
+              "entries": [
+                "NPCs need motives, facts they know, sample ways to respond and consequences that follow from player action. Environmental mechanisms require spatial diagrams and all reasonable operating approaches, not a single mandatory check.",
+                "Encounter size and threats are tailored to six current characters. Spacing, visibility, elevation and monster abilities must interact meaningfully. The Session 7 chasm fight is a positive reference; sparse two-day travel is the negative reference.",
+                "Optional routes and rewards remain optional in both the text and on the actual map."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Art, Handouts and Treasure",
+              "entries": [
+                "Use consistent original illustrations for meaningful locations, major characters, creatures, treasures and clues. Illustrations support play, not replace room mechanics.",
+                "Read-aloud should be evocative, accurate and concise. Important handouts must be reviewed for spelling, legibility, historic provenance and spoiler control."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Publication Quality Gate",
+              "entries": [
+                "{@b CONTENT:} Canon audit, no invented offscreen outcomes, sufficiently rich room interactions, correct player-facing knowledge.",
+                "{@b MECHANICS:} 2024 D&D rules check, real party-level balance, trap timings, spell effects and loot availability.",
+                "{@b MAPS:} Exact 5-foot scale, doors, stairs, no isolated zones, identical DM/player geometry and comprehensible vertical moves.",
+                "{@b RUNTIME:} Cold-read table simulation in 5etools; no hunting across distant sections to run a room; enough playable situations for session length.",
+                "{@b TECHNICAL:} Parse, table of contents matching room keys, monster/item source links, image URLs and actual 5etools import are checked.",
+                "{@b PASS STATUS v1:} Editorial structure and core JSON validation can pass before the illustrations and open encounter decisions. This v1 remains a working draft until the remaining gates pass."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Reference Benchmarks",
+              "entries": [
+                "Deadfall: Hooded Lantern room-level interactions. Keys from the Golden Vault: Afterlife Casino three-map system, Delphi Mansion multilevel keys, Revel's End fortress operations, Tockworth's Clockworks actionable in-world plan and Varkenbluff Museum exploration density.",
+                "These are structural and visual reference benchmarks. Published adventure text and illustrations are not reproduced in this original NCFA edition."
               ]
             }
           ]
