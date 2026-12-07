@@ -91,24 +91,50 @@
           ]
         },
         {
-          "name": "Chapter 4: Blackstone Temple — Played",
+          "name": "Chapter 4: Blackstone Temple — The Seven Captives",
           "headers": [
-            "Maps (geography only)",
-            "Established Outcomes"
+            "Overview and Timeline",
+            "Map, Lighting and Shared Security",
+            "B1 — The Outer Steps (NEW)",
+            "B2 — Vestibule and Hostile Lookout (NEW)",
+            "B3 — Desecrated Nave (NEW)",
+            "B4 — Service Passage (NEW)",
+            "B5 — Holding Chamber and Seven Prisoners (NEW)",
+            "B6 — Vestry, Ledger and Instruments (NEW)",
+            "B7 — Tal Rusk and the Reliquary (NEW)",
+            "B8 — Release, Report, Level Up",
+            "DM Readiness and Unresolved Art"
           ]
         },
         {
-          "name": "Chapter 5: Kellan's Well — Played",
+          "name": "Chapter 5: Kellan's Well — The Iron Covenant",
           "headers": [
-            "Maps (geography only)",
-            "Established Outcomes"
+            "Overview and Known Outcome",
+            "The Approved Canal Map and Physical Features",
+            "K1 — Canal Approach (NEW)",
+            "K2 — Alarm Runner and Watch Point (NEW)",
+            "K3 — Bow Gallery and Three Scouts",
+            "K4 — The Ranger's Report",
+            "K5 — Noren and the Veteran",
+            "K6 — Decanter and Investigation (NEW ROOM KEY)",
+            "K7 — Leaving the Well and the Next Session",
+            "Session Readiness Notes"
           ]
         },
         {
-          "name": "Chapter 6: Bellweather Under the Crown — Session 4 Record",
+          "name": "Chapter 6: The Crown Takes Bellweather — Playable City Adventure",
           "headers": [
-            "Session 4 — PLAYED / Authoritative",
-            "Crown Knowledge — DM Reference"
+            "Overview, Clock and Outcomes",
+            "Locations and Reaction Rules",
+            "C1 — The Disappeared Council",
+            "C2 — The Crown Guard and the Sack",
+            "C3 — Edda Pell and the Market",
+            "C4 — Koven House: An Audience with Occupation",
+            "C5 — Brakkus Negotiates",
+            "C6 — Bishop Brann and the Truth",
+            "C7 — Tulcornix's Request for Elowen",
+            "Epilogue and Follow-on Play",
+            "Release Check"
           ]
         },
         {
@@ -899,12 +925,23 @@
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 4: Blackstone Temple — Played",
+          "name": "Chapter 4: Blackstone Temple — The Seven Captives",
           "entries": [
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "Overview and Timeline",
+              "entries": [
+                "{@b PLAYED FACTS:} The party saved seven captives (Nela Orr, Council surveyors Lessa Dorn and Kav Orin, three temple caretakers, and a wounded temple guard), killed Tal Rusk and the remaining opponents, recovered a reliquary for Bishop Brann, and delivered a coded ledger, spyglass and compass into Council custody. The PCs reached level 4 after this adventure.",
+                "{@b RECONSTRUCTION:} The order of rooms, security methods, optional checks and descriptions below are new material for use by another DM. They do not claim to reproduce the original table's exact dungeon crawl. The captives and their relationships are canon, but exact testimony is only established where stated.",
+                "{@b STARTING LEVEL:} 3; a party of four is the historical size. Reward progression to level 4 after completing the temple adventure, consistent with the actual campaign.",
+                "{@b JOB:} Investigate disappearances at Blackstone Temple, free the captives and restore the reliquary. Tal Rusk leads a hostile group holding the building.",
+                "{@b RUNNING ORDER:} B1 outside approaches; B2 disturbed entry; B3 nave; B4 service corridor; B5 captives; B6 records and gear; B7 reliquary confrontation; B8 release and report. Multiple routes connect B3, B4, B5 and B6.",
+                "{@b SCENE DENSITY:} At least two investigative decisions, a captive interaction, one possible stealth route and one consequential confrontation. The scenario supports about three hours depending on player strategy, but there is no artificial timer just to fill time."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Map, Lighting and Shared Security",
               "entries": [
                 {
                   "type": "gallery",
@@ -980,28 +1017,130 @@
                       ]
                     }
                   ]
-                }
+                },
+                "{@b MAP WARNING:} The inherited temple art is unkeyed. B-number locations below are a NEW running key with readable room functions, not verified coordinates on that original image. Draw the connected rooms before running, or use them as theater-of-the-mind zones. Do not assert invented stair positions.",
+                "{@b SUGGESTED AREA CONNECTIONS (NEW):} Outer approach B1 leads to entry B2 and nave B3; service corridor B4 connects the nave to holding B5 and records B6; B3 and B6 offer different ways into B7. Any unlocked connection can be entered by normal movement.",
+                "{@b GENERAL FEATURES (NEW):} Old stone walls; 10-foot corridors; 15-foot nave ceiling; candle and shuttered-lantern illumination in occupied zones. Unattended outer corners are dim. No temple-wide anti-magic field or invented supernatural trap.",
+                "{@b ALARMS:} The defenders can call for help by voice or bell. Each guard must actually hear or see a disturbance; no instantaneous shared awareness. Captives can alert PCs to a nearby guard if they safely communicate."
               ]
             },
             {
               "type": "entries",
-              "name": "Established Outcomes",
+              "name": "B1 — The Outer Steps (NEW)",
               "entries": [
+                "{@b READ ALOUD:} {@i The temple doors stand beneath a weathered relief. The offering bowls have not been emptied, and the usual sound of worship is absent. A single lamp burns behind a shutter that ought to be open.}",
+                "{@b WHAT IS HERE:} Two ways in: a main ceremonial door and a narrow servant's delivery opening around the side. Neither is magical. A fresh cart rut leads toward the delivery opening.",
+                "{@b INVESTIGATION:} DC 12 Wisdom (Perception) notices a guard shadow in the entry vestibule; a careful approach or a PC with a vantage point sees it without a roll. DC 12 Intelligence (Investigation) reveals that the delivery opening has been used recently.",
+                "{@b CHOICE:} Knock and pose as supplicants, slip through the delivery opening, wait and watch, or attempt a direct assault. The defenders react to evidence and reasonable deception."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B2 — Vestibule and Hostile Lookout (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A small oil lamp illuminates baskets of votive candles. A half-open register lies beside the doorway. The muffled sound of iron scraping stone comes from within.}",
+                "{@b OCCUPANT:} One {@creature Guard|XMM} serving Tal Rusk, tasked with reporting visitors. This is a role assigned for the reconstruction, not a canon identity. The guard values personal survival.",
+                "{@b SOCIAL ROUTE:} A plausible temple errand, authentic message or disguise can get the PCs past with a contested roleplay check (suggested DC 13 Charisma [Deception] if uncertain). A false alarm might pull the guard away. He does not instantly recognize every adventurer.",
+                "{@b COMBAT:} Tight 6×7-square vestibule. The guard seeks cover and calls toward B3 if given a clear chance; he surrenders rather than fight to death if isolated.",
+                "{@b CLUE:} The register contains three recent supply deliveries and repeated notes about keeping 'guests' out of the nave. It does not reveal an invented mastermind."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B3 — Desecrated Nave (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Rows of benches have been dragged sideways into an uneven barrier. A torn banner hangs over the altar, and a brazier smolders where a worshipper would normally kneel.}",
+                "{@b FEATURE:} Two rows of heavy benches provide half cover, and the altar stands on a 5-foot dais. There is a visible hallway toward B4 and a second approach toward B7.",
+                "{@b OCCUPANTS:} One {@creature Bandit|XMM} keeping watch, and possibly one additional {@creature Guard|XMM} if earlier alarm had time to bring them from B6. If no alarm, the extra guard remains in B6.",
+                "{@b INTERACTION:} A character listening near B4 hears captives moving in the adjoining holding zone. Investigating the altar shows the reliquary is missing without requiring a successful roll.",
+                "{@b DEVELOPMENT:} If the occupants are tricked or bypassed, B5 captives may be released without a battle here. If fighting starts, line of sight and corridors determine who can arrive later."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B4 — Service Passage (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A narrow maintenance passage cuts behind the altar. Bundles of old vestments and cleaning supplies fill recesses along one wall.}",
+                "{@b PURPOSE:} This is the alternate stealth link between B3, B5 and B6. Its most useful feature is giving the party control over approach and escape.",
+                "{@b OBJECTS:} One broad cleaning trolley can block a 5-foot passage and provide half cover. No secret crushing trap is added.",
+                "{@b HAZARD:} A visibly cracked tile gives a loud report under rushing feet; no die roll is needed to avoid it if a PC studies the floor. If PCs run blindly, DC 11 Dexterity (Acrobatics) avoids noise. Noise may draw a nearby B6 guard."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B5 — Holding Chamber and Seven Prisoners (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Seven exhausted people look up from benches and blankets. One wears a stained temple uniform with an arm bound in cloth. Two others have surveyor's instruments hanging uselessly from their belts.}",
+                "{@b CAPTIVES:} Nela Orr; Lessa Dorn and Kav Orin (Council surveyors); three temple caretakers; and one wounded temple guard. These seven were the actual rescued people. Do not invent a death here when running the established-history mode.",
+                "{@b TALKING:} Each can report personally observed matters: the guards' patrol pattern, Tal Rusk's authority, and that a reliquary was taken into the inner temple. The surveyors do not magically know the Crown's future secret or the Radiant Well.",
+                "{@b RELEASE:} The room is watched from outside, but the captives are not magically bound. One lock can be opened with the guard's key, DC 13 Dexterity (Thieves' Tools) or by forcing the door noisily. The injured guard needs support to move quickly.",
+                "{@b DECISION:} Escort all seven out now, hide them while investigating, or split the party. After release they can move along B4 toward B2 if the route is clear."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B6 — Vestry, Ledger and Instruments (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Tall wooden cabinets have been opened and rummaged through. A coded ledger lies beneath an overturned inkpot beside a brass spyglass and a battered compass.}",
+                "{@b CLUES:} The ledger, spyglass and compass are real recovered objects. The ledger is coded; the precise cipher and contents were not retained, so it is evidence for future research rather than a guaranteed answer. Finding them requires searching the visible desk, not a high DC.",
+                "{@b OCCUPANT:} One {@creature Guard|XMM} checking papers if not previously drawn to B3. He is more interested in escaping with his own skin than in sacrificing himself.",
+                "{@b CHOICE:} Take documents to the Council, keep copies, or leave them. In played canon the objects ultimately entered Council custody before its departure.",
+                "{@b OTHER EQUIPMENT:} Ordinary candles, cloth, pen nibs and temple seal. Do not introduce a second important magic item."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B7 — Tal Rusk and the Reliquary (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i An ornate reliquary rests on a displaced stone stand. A broad-shouldered figure surveys the chamber, one hand near a weapon, as if weighing whether every step you take is worth the trouble.}",
+                "{@b TAL RUSK:} Tal Rusk leads the hostile group. His deeper affiliations, abilities and original monster stat block were not preserved in the current JSON. For this standalone adaptation use {@creature Bandit Captain|XMM} as a temporary rules proxy and mark it as a NEW mechanical choice. For four level-3 PCs, remove any extra attendants from the room; avoid simultaneous reinforcements from all passages.",
+                "{@b MOTIVE (NEW):} Tal wants to remove the reliquary and intimidate witnesses while covering evidence of his unlawful occupation. He is willing to bargain for unimpeded exit but will not give up the reliquary cheaply.",
+                "{@b TACTICS:} Use a 10×12-square ritual chamber with cover from two standing pillars; no invented damaging aura or magic traps. Tal focuses on a weak escape route if the PCs turn the fight against him. Nearby guards join only if they had time and a clear passage.",
+                "{@b RESOLUTIONS:} The party can confront, ambush, deceive, or negotiate for the relic and captives. In original played canon Tal Rusk and remaining opposition were killed. Other DMs may allow a survivor, which creates a branch for their separate version."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "B8 — Release, Report, Level Up",
+              "entries": [
+                "{@b READ ALOUD:} {@i With the last captive clear, the temple seems strangely large and quiet. The reliquary sits heavier in your hands than its size suggests, and the city beyond the doors has no idea how near this place came to silence.}",
+                "{@b CANON OUTCOME:} Seven captives freed, reliquary passed to Bishop Brann. The coded ledger, spyglass and compass went to Council custody. The PCs advanced to level 4.",
+                "{@b ALTERNATE TABLE:} If another party fails to recover the reliquary, leave a clear follow-up location or witness lead rather than pretending the relic teleports to Brann.",
+                "{@b REWARDS:} Temple thanks and public goodwill are appropriate. No new coin payout was established in source, so money must be negotiated at the table or designated a NEW option.",
                 "The party freed seven captives: Nela Orr, Council surveyors Lessa Dorn and Kav Orin, three other temple caretakers and a wounded temple guard.",
                 "Tal Rusk and remaining opponents were killed; the recovered reliquary went to Bishop Brann. The coded ledger, spyglass and compass passed into Council custody before the Council departed.",
                 "The PCs reached level 4 after Blackstone.",
                 "The former Council sentenced Pepper for killing Kaleb to five service missions: Kellan's Well unpaid, four subsequent paid missions. That sentence has never been formally discharged."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM Readiness and Unresolved Art",
+              "entries": [
+                "{@b RUNNABLE TEXT:} Reconstructed opening, multiple routes, captive information, Tal encounter, clues and ending are supplied.",
+                "{@b STILL REQUIRED FOR PUBLISHED EDITION:} Match the eight keyed descriptions to a newly verified illustrated five-foot DM and player map; the old art contains no trusted key coordinates. Confirm Tal Rusk's intended combat block at four level-3 PCs if reusing historical mini inventory.",
+                "{@b CANON PROTECTION:} The playable proxy and new layout are adaptation material, not revised statements about Session 3's historical actions."
+              ]
             }
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 5: Kellan's Well — Played",
+          "name": "Chapter 5: Kellan's Well — The Iron Covenant",
           "entries": [
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "Overview and Known Outcome",
+              "entries": [
+                "{@b HISTORICAL FACTS:} Level-4 party infiltrated Kellan's Well, stopped an alarm runner using Tasha's Hideous Laughter, encountered three Scouts in the bow gallery, used Fog Cloud to interfere with their sight, and learned information from a Ranger's surface thoughts. Arunum broke through the ceiling to flank Noren and his Warrior Veteran. Noren revealed the Crown's coming takeover while alive. He and the Veteran were bound; killed only in the NEXT session. Pepper recovered the Decanter of Endless Water.",
+                "{@b ADAPTATION:} Room placements, descriptive text, additional guards' dialogue and suggested DCs in this chapter are reconstructed for independent use. Do not overwrite the play record.",
+                "{@b LEVEL AND GROUP:} A party of four at level 4 is the original context. The historical scenes can be run in approximately 3–4 hours, depending on negotiation and combat.",
+                "{@b OBJECTIVE:} Infiltrate an Iron Covenant post at a canal-side well, confront Noren Vale, and learn why his faction has occupied the site. It is not necessary to repair a sluice to count the mission as completed.",
+                "{@b CHOICES:} Main canal entry or elevated gallery, silence or intercept the alarm runner, restrain or fight guards, extract information from Noren, and decide how to handle the prisoners afterward."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Approved Canal Map and Physical Features",
               "entries": [
                 {
                   "type": "gallery",
@@ -1037,30 +1176,212 @@
                       }
                     }
                   ]
-                }
+                },
+                "{@b SCALE:} The inherited 22×26 map features a 20-foot-wide canal and an upper box-top bow gallery. The illustration is the trusted tactical footprint; W-number sections below are a NEW text key awaiting keyed labels on the artwork.",
+                "{@b SUGGESTED FEATURES (NEW):} Stone embankments and a raised gallery overlooking moving water; the upper platform has exposed edges and partial cover. Place the alarm runner, three Scouts and Noren's zone on the actual approved map rather than in imagined hidden rooms.",
+                "{@b FLOODING:} Water moves through the existing canal. The removed proposed sluice-repair task is NOT necessary, and no unseen current automatically kills the party."
               ]
             },
             {
               "type": "entries",
-              "name": "Established Outcomes",
+              "name": "K1 — Canal Approach (NEW)",
               "entries": [
+                "{@b READ ALOUD:} {@i Dark water moves through a broad channel beneath a timber gallery. Voices echo from above, and a narrow maintenance path winds toward a guarded access point. Every footstep along the wet stone sounds louder than it ought.}",
+                "{@b OPTIONS:} PCs can approach via the embankment, use rope/flight, or seek the gallery stairs. A careful route can avoid the initial lookout; characters who rush may become visible.",
+                "{@b CLUES:} A discarded Covenant token and recent bootprints establish organized occupation. Neither points automatically to the distant Radiant Well.",
+                "{@b CHECK:} A muddy ledge calls for DC 12 Dexterity (Acrobatics) only if a character leaps across during a chase or combat; normal walking is possible with time."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K2 — Alarm Runner and Watch Point (NEW)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A sentry leans toward a small signal gong, listening for the sound of footsteps below. The gong hangs on a chain within arm's reach.}",
+                "{@b OCCUPANT:} One {@creature Guard|XMM} (new mechanical proxy) is tasked with warning the gallery and Noren if intruders appear.",
+                "{@b ALARM:} When a guard sees clear evidence of a hostile intrusion, on their turn they may strike the gong with an action. The party can disarm, distract, restrain or incapacitate them. {@spell Tasha's Hideous Laughter|XPHB} works normally if cast and is not automatically countered by a scripted ally.",
+                "{@b CANON:} The original alarm runner was disabled with Tasha's Hideous Laughter before the alarm.",
+                "{@b CONSEQUENCE:} If gong sounds, the three gallery Scouts use positions and cover to prepare; Noren may try to negotiate rather than blindly send every defender."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K3 — Bow Gallery and Three Scouts",
+              "entries": [
+                "{@b READ ALOUD:} {@i Three figures with bows occupy an elevated row of cover above the canal. The gallery affords sight down the passage, but the parapet leaves their lower bodies concealed.}",
+                "{@b ENEMIES:} Three {@creature Scout|XMM} creatures. If those stats prove too difficult for the actual party, adjust their numbers before play, not their HP secretly mid-fight.",
+                "{@b ARENA:} Use the elevated section of the 22×26 approved map, not all 572 squares as the active battlefield. Keep the scouts near the guard rail and access stairs so melee characters have a route to engage.",
+                "{@b TACTICS:} Scouts favor arrows from cover and fall back when sight lines collapse; they do not shoot accurately through {@spell Fog Cloud|XPHB} without rules support.",
+                "{@b PLAYED TACTIC:} Fog Cloud obscured the gallery and interfered with defender sight. Use its actual 2024 rules rather than pretending it blocks sound.",
+                "{@b NONCOMBAT:} Scouts can be lured off the platform, restrained, negotiated with or bypassed; capture yields evidence that Noren is the leader."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K4 — The Ranger's Report",
+              "entries": [
+                "{@b READ ALOUD:} {@i A wary ranger stops short of committing to an answer. His words offer little; the direction of his glance tells a different story.}",
+                "{@b OCCUPANT:} One {@creature Ranger|XMM} if that block is available in the configured compendium. If not, use a Scout for combat and the Ranger title for the story; this is an adaptation placeholder, not a custom stat claim.",
+                "{@b INFORMATION:} He knows Noren is concealed nearby and has recently received alarming news about changes in the city's political future. He offers partial answers to protect his employer.",
+                "{@b PLAYER OPTIONS:} Question, listen, search for written messages, intimidate, or use legally cast mind-reading. The original party used a way to read surface thoughts and learned more than the Ranger said aloud.",
+                "{@b CHECK:} DC 13 Wisdom (Insight) detects an obvious omission during a conversation, but does not reveal hidden facts on its own. An appropriate spell gives its actual effect."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K5 — Noren and the Veteran",
+              "entries": [
+                "{@b READ ALOUD:} {@i Noren Vale waits beside a weathered table covered with hastily gathered papers. A heavily armed veteran stands near him. Noren's eyes move from the door to the ceiling as if weighing escape routes.}",
+                "{@b IDENTITY:} Noren Vale leads the Iron Covenant. His Warrior Veteran is the trusted guard. Use {@creature Veteran|XMM} for that guard and a conservative bandit-leader proxy for Noren if the original NPC sheet is unavailable. The historical chapter does not identify a separate official Noren combat block.",
+                "{@b THE SECRET:} Noren knows the former Council plans to hand Bellweather to the Crown. He reveals the impending takeover when it may save his life, not because every conversation triggers an exposition cutscene.",
+                "{@b BATTLEFIELD:} Compact 12×14-square area using the map's guard-office section. If the map's actual roof permits physical access from above, a character can break through with an appropriate plan. Do not force the roof breach onto another group.",
+                "{@b NEGOTIATION:} Offer surrender, release of evidence, or safe passage. Noren bargains and lies selectively. A PC whose question is answered earns a usable clue even if Noren refuses to surrender.",
+                "{@b CANON:} Arunum broke through the ceiling to flank Noren and the Veteran. They were bound, not killed, at the conclusion of this mission."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K6 — Decanter and Investigation (NEW ROOM KEY)",
+              "entries": [
+                "{@b OBJECTIVE OBJECT:} The {@item Decanter of Endless Water|XDMG} is an actual recovered item that went to Pepper. Place it in an accessible supply alcove on the approved tactical map for an independent run. This precise alcove is a NEW reconstruction, not a retained original coordinate.",
+                "{@b DISCOVERY:} A visible decanter with anomalous supply labels can be found through attentive searching. A DC 12 Intelligence (Arcana) check identifies likely magical function but is not a necessary gate to collecting it.",
+                "{@b DOCUMENTS:} Noren's papers indicate the Covenant's local activities; they do not automatically identify the Radiant Well or reveal all Crown intentions.",
+                "{@b RESOLUTION:} The mission counts as complete even without repairing waterworks. Capturing Noren and the Veteran provides a direct segue into Chapter 6."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "K7 — Leaving the Well and the Next Session",
+              "entries": [
+                "{@b CANON BRIDGE:} PCs return with Noren and his Veteran bound. In the original game they were killed in the following session after the Council departed. Do not pre-write their deaths into this chapter's battle.",
+                "{@b OTHER TABLES:} Another DM can imprison them, turn them over to authorities or let them escape; those choices create a different branch and require revising later chapter conditions.",
+                "{@b REWARDS:} Pepper holds the Decanter of Endless Water. Original Kellan's Well wages of 100 gp each to Jarrock, Aaron and Arunum were later paid by Bishop Brann; Pepper was not paid, and this mission fulfilled her unpaid service term. Do not pay them twice.",
                 "The four level-4 adventurers stopped the alarm runner with Tasha's Hideous Laughter. Fog Cloud interfered with Bow Gallery defenders; three Scouts were encountered there.",
                 "Aaron read a Ranger's surface thoughts, learning information about Noren concealed by the Ranger's spoken responses. Arunem broke through the ceiling to flank Noren and his Warrior Veteran.",
                 "Noren Vale was leader of the Iron Covenant and revealed the impending Crown takeover to save himself. The party bound him and the Veteran. Their deaths occurred in the next session.",
                 "The Decanter of Endless Water was recovered and went to Pepper. Jarrock's drinking and Pepper's refusal to heal him were player-driven moments.",
                 "The proposed sluice repair was removed. The mission counted as COMPLETE without restoring a sluice. No automatic level-up beyond level 4 is established."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Session Readiness Notes",
+              "entries": [
+                "{@b STRONG:} Meaningful entry choices, gallery positioning, alarm, Ranger social interaction, Noren's revelation and character-driven consequences.",
+                "{@b GAP:} Official-style replacement image with K1–K7 locations, precise vertical elevation/line-of-sight grid, and confirmed Noren/Ranger stat choices for an independent party."
+              ]
             }
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 6: Bellweather Under the Crown — Session 4 Record",
+          "name": "Chapter 6: The Crown Takes Bellweather — Playable City Adventure",
           "entries": [
             {
               "type": "entries",
-              "name": "Session 4 — PLAYED / Authoritative",
+              "name": "Overview, Clock and Outcomes",
               "entries": [
+                "{@b CANON START:} Following Kellan's Well, the party holds Noren Vale and his Veteran. By the time they return, the Council has departed after selling Bellweather to the Crown.",
+                "{@b PLAYED OUTCOMES:} Noren and Veteran killed, Veteran beheaded, Arunum carried his body in a sack, and a guard confirmed Council's departure. Pepper clashed with Edda Pell at The Spare Button, went to Koven House to report her, was detained under a service claim, and Brakkus secured Pepper's release into his custody. Bishop Brann offered an intelligence-sharing arrangement. Tulcornix requested Elowen's rescue.",
+                "{@b RECONSTRUCTION:} The C-number scenes below are a playable set of city situations for an independent DM. They are NOT proof that the original PCs visited those exact zones in this exact order.",
+                "{@b LEVEL:} 4. No fixed combat is needed to make this a full social/political adventure. It is 2.5–3.5 hours when PCs investigate rumors, split up, negotiate, confront authority and take a new job.",
+                "{@b FOCUS:} The city has genuinely changed hands; authority has rules and consequences. The PCs' decisions can win allies, create pressure, or expose weaknesses in the occupation."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Locations and Reaction Rules",
+              "entries": [
+                "{@b MAP:} Use the approved city map from Chapter 2. C1–C7 are city SCENE KEYS, not unprinted doors or invented map cells.",
+                "{@b KNOWN FACTIONS:} Crown administration under King Hendrix Stucky and royal heirs Reginald and Narcia; former Council departed; Brakkus at Ledger House; Bishop Brann; Koven House guards and staff; traveling merchant Jord and independent market traders.",
+                "{@b CIVIC RESPONSE:} Guards can detain people for direct observed grounds or records they consult; information takes time to travel. An employer, ally or witness does not spontaneously know private party actions.",
+                "{@b GENERAL GOAL:} Learn what happened to the Council, resolve custody/authority threats, speak with Brann and decide whether to accept Tulcornix's request."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C1 — The Disappeared Council",
+              "entries": [
+                "{@b READ ALOUD:} {@i The familiar Council insignia has been removed from the public notices. In its place hangs a fresh proclamation bearing royal authority. The streets are busy, but conversations stop when the words 'the Council' are spoken too loudly.}",
+                "{@b WHAT CAN BE LEARNED:} The Council sold Bellweather and left; Crown officials now administer the city. A guard can confirm the departure. The ordinary public does not automatically know what the Crown is secretly researching.",
+                "{@b CANON:} The party killed Noren and his Veteran after the Well, and the headless Veteran's body was carried in a sack. In a separate run, that killing is a CHOICE with lasting consequences, not a forced precondition.",
+                "{@b SCENE OPTIONS:} Report prisoners to former Council contacts, conceal them, question a guard, go to Ledger House or investigate the proclamation. Anyone studying the new administrative signs can find Koven House without a roll."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C2 — The Crown Guard and the Sack",
+              "entries": [
+                "{@b READ ALOUD:} {@i A city guard steps into the road, looks from your faces to the shape of the heavy sack, and asks what you are carrying. His gaze lingers on the bloodstained cloth.}",
+                "{@b PLAYER CHOICE:} Truth, distraction, intimidation, concealment or surrender of the sack. The guard's concern is public safety and credible evidence; he is not privy to the entire raid or the Crown's secret objectives.",
+                "{@b CHECKS:} Use an appropriate contested Deception or Persuasion check only where an uncertain lie or excuse matters. For an ordinary citizen simply asking about the Council, no check is necessary.",
+                "{@b CANON:} The guard confirmed the Council no longer existed as an active body. The sack was repeatedly slammed onto the ground afterward. The exact individual who did that has not been established.",
+                "{@b ALTERNATE PATH:} If the group avoids the guard, the public notice at C1 still conveys the political change."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C3 — Edda Pell and the Market",
+              "entries": [
+                "{@b READ ALOUD:} {@i The merchant at the center of the stall watches a customer with the practiced suspicion of someone who has heard every story twice. The shelves hold odds and ends of wildly different sizes and purposes.}",
+                "{@b EDDa PELL:} Edda Pell is the half-orc proprietor of The Spare Button; she has an Irish-accented voice in the original game. She knows her stock and wants ordinary business, not an invented Crown intelligence mission.",
+                "{@b INTERACTIONS:} Haggle over an item, disagree about quality, complain about service, leave a review with others, or try to report alleged wrongdoing. Appendix J contains the actual store inventory.",
+                "{@b CANON:} Pepper had an unpleasant interaction, then independently went to Koven House to report Edda. Other DMs should let their players decide whether they complain, rather than automatically detaining someone at a market stall.",
+                "{@b CONSEQUENCES:} Edda may refuse a sale after abuse; she can still be an honest merchant. Do not turn every merchant dispute into combat."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C4 — Koven House: An Audience with Occupation",
+              "entries": [
+                "{@b READ ALOUD:} {@i Royal guards stand outside a busy office where petitioners queue with papers. A clerk checks names against a book before allowing anyone to pass. Behind the counter a painted notice lists service obligations and civil debts.}",
+                "{@b HOW ADMINISTRATION WORKS:} The clerk records petitioners and can consult an active service list; guards physically control exits if detention is legally asserted. This is a coercive administrative system, not a magical omniscience engine.",
+                "{@b PEPPER'S CASE:} Pepper's service sentence originates with the former Council. Crown guards claim her remaining obligation and detain her for hard labor in the southern ruins. Brakkus later negotiates her release into his custody.",
+                "{@b PLAYER APPROACHES:} Demand reasons, request a supervisor, show an actual order, pay a fee if authorized, call Brakkus, attempt a nonviolent exit, or resist. The clerk might be slow, nervous or rigid, but not spontaneously crueler solely to force an encounter.",
+                "{@b CANON:} Pepper was detained after presenting herself to complain and guards found her name; the exact legal text of the Crown's claim was not supplied, so do not pretend there is a fully verified legal statute.",
+                "{@b OTHER PLAYTHROUGHS:} If nobody on the party's paperwork is detained, use the encounter to demonstrate occupation and route the group toward Brann/Brakkus without forcing an arrest."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C5 — Brakkus Negotiates",
+              "entries": [
+                "{@b READ ALOUD:} {@i Brakkus arrives without fanfare. He listens to the guard's accusation in full, then asks a few precise questions about what authority the office actually holds.}",
+                "{@b BRAKKUS:} Devotion Paladin of Oghma and a recognized figure at Ledger House. He objects to arbitrary abuse but can understand that the Crown has real administrative power.",
+                "{@b NEGOTIATION:} A written custodial arrangement, trusted reputation and the guard's desire to close the matter can all matter. An appropriate Persuasion check may speed an agreement, but Brakkus's original success was based on a negotiated release, not a secretly fabricated royal pardon.",
+                "{@b CANON:} Brakkus obtained Pepper's release into his custody. Exact terms remain unresolved. This is NOT the same as fully discharging Pepper's four remaining service missions.",
+                "{@b DECISIONS:} The PCs can accept conditions, request a document, contest the claim, or take a more dangerous route. Each should yield different Crown awareness and future leverage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C6 — Bishop Brann and the Truth",
+              "entries": [
+                "{@b READ ALOUD:} {@i Behind the temple's quieter doors, Bishop Brann listens before he answers. The news is bad, but his manner is steady: the city has been sold, and most of those with authority have already left it.}",
+                "{@b WHAT HE KNOWS:} The Council sold the city and left; he refused a payout connected to the acquisition. He distrusts abuses of Crown control and wants reliable information, not reckless public martyrdom.",
+                "{@b OFFER:} The party can work publicly for the Crown while discreetly passing information to Brann and Brakkus. He makes no demand that they take every job or risk themselves without consent.",
+                "{@b PAYMENTS:} Bishop Brann actually paid Kellan's Well wages of 100 gp EACH to Jarrock, Aaron and Arunum; Pepper received none. Record these transfers as already completed in the historical campaign.",
+                "{@b CLUE:} Brakkus can mention old folklore about mind-affecting magic in Bellweather. Neither Brann nor Brakkus knows the exact Radiant Well location from this conversation.",
+                "{@b CHOICE:} Confide in Brann, decline to spy, ask how information reaches him, or leave. The Bishop will not expose them simply for declining."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "C7 — Tulcornix's Request for Elowen",
+              "entries": [
+                "{@b READ ALOUD:} {@i An aarakocra approaches with the strained courtesy of someone who has rehearsed his request too many times. 'My brother is dead,' he says. 'His widow is still in their hands. I don't know whom else to ask.'}",
+                "{@b WHO AND WHY:} Tulcornix Avemvir was Kaleb's adopted aarakocra brother. Kaleb was killed by Pepper; Elowen is his widow and an indentured servant at Cardon Weavehouse.",
+                "{@b OBJECTIVE:} Get Elowen safely out of the Weavehouse. Tulcornix offers no reward and cannot simply order Jaroood to release her.",
+                "{@b FINANCIAL OBSTACLE:} Elowen's stated debt principal 150 gp plus 200 gp administrative fees and 50 gp per billed day. The four-day ledger amount of 550 gp applies by the time of the Weavehouse prep; it is not money offered to the PCs.",
+                "{@b ALTERNATIVES:} Pay authentic release fee, find legitimate superseding order, investigate an exit, disguise themselves, negotiate or fight. The chosen method determines how Chapter 7 begins.",
+                "{@b OUTCOME:} In the played campaign they chose covert rescue; an independent party can choose another means and change the ensuing chapter's alarm state."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Epilogue and Follow-on Play",
+              "entries": [
+                "{@b CANON END:} The party knows the Council is gone and the Crown administers Bellweather; Brakkus arranged Pepper's release into his custody; Brann offered intelligence cooperation; Tulcornix wants Elowen rescued.",
+                "{@b NO RETCON:} The Crown still has no established knowledge that Tulcornix enlisted the PCs. The Council's sale and departure are genuine facts, not clues to a magical controller.",
+                "{@b NEXT:} Chapter 7 starts the Weavehouse mission. The playing environment and guards are independent actors, not a sequence of mandatory scenes.",
                 "After the Well, the party killed Noren and his Veteran. The Veteran was beheaded; Arunem carried the body in a bag. A city guard confirmed the Council was gone. The bag was repeatedly slammed to the ground; the precise actor and final whereabouts of the body are not recorded.",
                 "Pepper went alone to the market and had a bad encounter with Edda Pell, half-orc owner of The Spare Button, now voiced with an Irish accent.",
                 "Pepper voluntarily approached Koven House to report Edda. Royal guards recognized her in their records, asserted the Crown held her service contract and detained her for hard labor at the southern ruins.",
@@ -1070,17 +1391,19 @@
                 "Brakkus described an old legend of possible mind-affecting magic in Bellweather. Only the legend was shared; the Well's identity and position remain unknown to Brakkus.",
                 "Tulcornix Avemvir, Kaleb's adopted aarakocra brother, sought help freeing his sister-in-law Elowen, Kaleb's widow, from Crown-controlled Weavehouse indenture.",
                 "At the table Elowen's alleged debt was stated as 150 gp principal, 200 gp administrative charges and 50 gp/day for room and board. Pepper offered all her money. No release or payment is confirmed.",
-                "Aaron stationed Drysa to watch the Weavehouse overnight. The party started planning a covert rescue; Brakkus advised stealth."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Crown Knowledge — DM Reference",
-              "entries": [
+                "Aaron stationed Drysa to watch the Weavehouse overnight. The party started planning a covert rescue; Brakkus advised stealth.",
                 "King Hendrix Stucky reigns; Prince Reginald and Princess Narcia administer Bellweather. The former Council, including Perrin Cardon, has departed.",
                 "Koven House accepts public petitions and administers Crown contracts. Brakkus negotiated Pepper's release into his custody, with the precise conditions still unresolved.",
                 "The Radiant Well is a real magical phenomenon below Bellweather (DM knowledge). Brakkus and the party know only an old legend; its location, workings and the Crown's involvement remain unestablished.",
                 "The Crown has no known connection between Tulcornix and the adventurers."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Release Check",
+              "entries": [
+                "{@b RUNNABILITY:} Seven chronological urban situations, actual authority response and multiple choices. No special combat map needed beyond the city geography and Weavehouse reference.",
+                "{@b REMAINING:} NPC portraits, accurate in-world Crown proclamation, and an optional city noticeboard handout would elevate production quality but aren't required for understanding the scenes."
               ]
             }
           ]
