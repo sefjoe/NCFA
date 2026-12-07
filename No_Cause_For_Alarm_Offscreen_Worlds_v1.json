@@ -177,33 +177,21 @@
           ]
         },
         {
-          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
+          "name": "Chapter 8A: The Keepward Passage — Expedition to Savin's Keep",
           "headers": [
-            "Session 7 — Canon and Continuity",
-            "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
-            "Opening — Long Rest, Level 5, Iona Venn at Ledger House",
-            "Player Handout — Crown Recommissioning Writ (Public Only)",
-            "Jord — The Private Conversation",
-            "The Sea Beast — Why Ships Cannot Reach Savin's Keep",
-            "Two Days Through the Ancient Tunnels — Route and Clock",
-            "T1 — Day-One Collapsed Gallery",
-            "T3 — Dry Watch Station / Long Rest",
-            "T4 — Day-Two Drowned Passage (Pressure Chamber and Emergency Overflow Room)",
-            "T2 — Day-Two Spindle Chasm",
-            "MAP MASTER — 48×36 Session Maps",
-            "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
-            "D2 — Records Walk L2, L3 Guard Niche and Sealed Archive L4",
-            "D2b — L5 Jailer Post and L6 Old Cellblock (Optional Undead Patrol)",
-            "HANDOUT 1 — Last Watch Account (Ancient; Partly Ruined)",
-            "HANDOUT 2 — Transfer Register / Marren Library Lead",
-            "D3 — L9 Tide Engine, L13 Dry Bypass and Stair A Controls",
-            "D4 — L11 Flooded Sump (Water Elemental, Owned Mini #138)",
-            "D5 — L9 Tide Engine Troll and L10 Investigative Watch Vault",
-            "Upper Savin's Keep — Expanded 22×32 Garrison, Aligned Stair A",
-            "Final Puzzle — L9 Intake → U9 Governor → U13 Horn → U3 Resonator",
-            "Dungeon Treasure and Supplies — No Coins; Current v7 Map Coordinates",
-            "Clue and Faction Response Tracker — Brakkus, Brann, Jord, Crown",
-            "Crown Verification, Pepper's Credit and Future Campaign"
+            "Adventure Overview and Played Outcomes",
+            "The Crown Commission and Private Stakes",
+            "Environmental Features, Navigation and Maps",
+            "P1 — A Crown Writ and an Unofficial Request",
+            "P2 — Old Military Hatch",
+            "P3 — Fallen Gallery and Maintenance Bypass",
+            "P4 — Signal Junction (NEW ADAPTATION)",
+            "P5 — Dry Barracks and the Wolves",
+            "P6 — Tide-Scratched Passage (NEW ADAPTATION)",
+            "P7 — Drowned Passage and Emergency Overflow",
+            "P8 — Spindle Chasm: Roper and Two Harpies",
+            "P9 — Fallen Court and the Unanswered Watch",
+            "Finished Adventure Review"
           ]
         },
         {
@@ -2010,41 +1998,22 @@
           ]
         },
         {
-          "type": "section",
-          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
+          "name": "Chapter 8A: The Keepward Passage — Expedition to Savin's Keep",
           "entries": [
             {
               "type": "entries",
-              "name": "Session 7 — Canon and Continuity",
+              "name": "Adventure Overview and Played Outcomes",
               "entries": [
-                "{@b SESSION 7 PLAYED — CONFIRMED TABLE REPORT:} Session 7 lasted exactly three hours. The two-day tunnel approach had too few substantive situations, and the map/encounter layout was hard to follow, requiring extensive DM improvisation. The DM moved one feral wolf-form Werewolf and two ordinary Wolves from the planned T1 gallery into the barracks/watch-station area, where the party found the ancient order 'Remain at your posts until relieved.' The party later fought the Roper and two Harpies at the chasm; the DM called it a very fun fight and considered combat balanced. The party reached Savin's Keep and heard the planned mysterious challenge 'Who comes to relieve us?' The players gasped and did not answer before the session ended. The speaker's identity remains unknown.",
-                "{@b SESSION 7 — ADDITIONAL PLAYED DETAILS:} At the opening, there was no particular roleplaying development reported with Iona Venn, Jord or the Tabaxi Druid's introduction, but Pepper PURCHASED one Polaroid OneStep 600 camera and one sealed 10-shot pack of Polaroid 600 color film from Jord's stock; the exact price paid was not reported. During travel, the DM called for DC 10 Survival checks for slipping or falling debris between locations; the party succeeded on these checks. The DM's response indicates no overnight rest was taken in the tunnels. In the pressure chamber, the party reached the side emergency chamber while the water was approximately 3 feet deep. In the chasm fight, the players ensnared the Roper to prevent movement (specific effect/ability not recorded), and Aaron cast Cloud of Daggers on it. No treasure was reported found, apart from the discovered inscribed order as a clue. The table reported an enjoyable session; the new character participated with some rules assistance.",
-                "{@b SESSION 8 HANDOFF — CONFIRMED STATE:} The party has arrived at Savin's Keep immediately following the Roper-and-Harpies fight. The voice from deeper in the Fallen Court asked 'Who comes to relieve us?' and nobody answered; resume with the question hanging unanswered. The barracks' 'Remain at your posts until relieved' order was found during play. Pepper has one camera and one sealed film pack; Jord's remaining shop stock has been reduced accordingly. Do not assume the party recovered unreported treasure, activated mechanisms beyond what has been stated, or earned Crown wages/service credit before verification.",
-                "{@b CAMPAIGN HIATUS — DECEMBER 2026 THROUGH WINTER BREAK:} NCFA is on hiatus until Texas Tech University resumes classes for Spring 2027. The published first class day is Wednesday, January 13, 2027; this is a return-to-availability milestone, not a confirmed next game date. Resume with the party at Savin's Keep after the played Fallen Court cliffhanger, with the unknown voice asking 'Who comes to relieve us?' No further NCFA scenes have been reported played.",
-                "{@b ORIGINAL SESSION 7 PLAN — RETAINED AS PREP, NOT PLAYED CANON:} The remainder of Chapter 8 preserves the pre-session design for reference; the confirmed Session 7 table report above overrides planned encounter placement and other differences. Do not assume any unreported encounter, Long Rest, or character introduction occurred just because it appears in prep. The party DID reach the planned Fallen Court cliffhanger after the Roper/Harpy encounter.",
-                "{@b DM LESSON FROM SESSION 7 (PREPARATION STANDARD):} When a combat has only a few monsters, its usable combat space should be smaller and more focused; avoid spreading a sparse encounter across a huge open map unless the terrain and range are themselves the tactical premise. Physical mat dimensions are a maximum capacity, not a target encounter footprint. Also: do not treat elapsed in-world days as playable substance; multi-day travel requires enough distinct actionable situations, and every illustrated panel must have unambiguous spatial separation and navigation instructions. Apply these lessons while preparing Session 8 and later sessions; this is not a retroactive change to the already-played encounters or existing Session 8 maps.",
-                "{@b PARTY / MILESTONE:} Jarrock (Dragonborn Rogue), Aaron Dunamus (Dhampir Fighter/Warlock), Arunum (Kalashtar World Tree Barbarian), Pepper (Human Light Cleric), Detritus (Rock Gnome Wizard), and an unnamed Tabaxi Druid make six planned level-5 PCs after a Long Rest. Jord introduces the Tabaxi Druid at Ledger House; her character name and personal background remain open. Pepper still owes four paid service terms; successful Crown contract completion counts as one.",
-                "{@b LOCATIONS:} Savin's Keep stands on an island guarding Bellweather's harbor. Ledger House is Brakkus's independent inn; Koven House is Crown headquarters. Marren Library has Restricted Stacks (room 8) and Storage (room 9), and is distinct from Blackstone Temple and Varen Keep. No basement has been established at Marren Library.",
-                "{@b ORIGINAL CITY:} Savin's Keep was the last holdout of original Bellweather before its collapse; today's inhabited city was reclaimed later. Ancient accounts say townspeople began speaking and acting as one and that an erased name 'consumed the city.' These are historical accounts, not a proven explanation.",
-                "{@b FACTION MOTIVES:} The Crown genuinely wants to secure the harbor fortress and secretly seeks evidence of old-city magic. Jord independently seeks the same kind of information. Neither knows the Radiant Well's location or role, and Jord's larger purpose has not been established.",
-                "{@b RESISTANCE:} Brakkus Ledgerhelm and Bishop Brann asked the party to cooperate publicly with the Crown and share discoveries privately. Brakkus is a retired level-16 Oghma paladin; his mother Elena was a librarian, with no established connection to Marren Library."
+                "{@b RUNNING VERSION:} This chapter is a standalone adaptation of the played Session 7 material, intended for approximately six level-5 PCs and a three-to-four-hour game. Added locations and interaction options are NEW ADAPTATION material for other DMs, not retroactive history.",
+                "{@b OBJECTIVE:} Reach Savin's Keep via the original city's tunnels. Ships cannot use the harbor while a great sea creature patrols it. Crown Deputy Commissioner Iona Venn commissions the party, and Jord privately asks them to watch for ancient records.",
+                "{@b PLAYED HISTORY:} The three wolves were fought in the barracks (one feral wolf-form Werewolf and two normal Wolves); the inscribed watch order was found there. The party passed improvised DC 10 travel Survival checks, sheltered when floodwater reached about 3 ft, ensnared the Roper while Aaron cast Cloud of Daggers, fought two Harpies, then reached Fallen Court. There, an unidentified voice asked 'Who comes to relieve us?' and no one answered. No overnight rest or treasure discovery was reported.",
+                "{@b RUNNING ORDER:} P1 royal commission (opening); P2 hatch; P3 gallery; P4 signal junction; P5 barracks/wolves; P6 tide-scarred passage; P7 flood chamber; P8 spindle chasm; P9 arrival. All are accessible on the single route; players may bypass exploration. Do not manufacture mandatory combats to extend the game.",
+                "{@b PLAYTIME DESIGN:} Two significant combats, one environmental set piece, and three investigation/travel interactions support the intended three-to-four-hour table session. The journey spans roughly two days in world time, but its interest comes from decisions rather than rolling on every passage."
               ]
             },
             {
               "type": "entries",
-              "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
-              "entries": [
-                "{@b ORIGINAL SESSION 7 ORDER (HISTORICAL PREP; PLAYED OUTCOMES ABOVE SUPERSEDE):} Long Rest and level 5; Jord brings the Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; arrival at island-side entrance B in L1 Fallen Court, ending on the eerie voice that echoes the T3 watch order. The Tabaxi Druid's name and backstory remain for that character's player to decide.",
-                "{@b SESSION 7 FINAL BEAT:} After the chasm and enclosed crossing, reach entrance B/L1, deliver the two-part arrival and Last Watch read-aloud, and stop on {@i 'Who comes to relieve us?'} before identifying the speaker. Session 8 begins with the characters in the Fallen Court. This is the intended four-week-hiatus cliffhanger.",
-                "{@b SESSION 7 PREP:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg with matching PLAYER SVG. Monster links: {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM}. Conditions to mark: Grappled, Poisoned, Charmed and Incapacitated, plus Harpy Concentration. Mini numbers and pocket locations appear in T1 and T2.",
-                "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
-                "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
-                "{@b ENCOUNTER BUDGETS (SIX LEVEL-5 PCs, 2024):} Low 3,000 XP; Moderate 4,500 XP; High 6,600 XP. Monster XP and starting positions are keyed to their encounters. T2's ledges, fall and Roper Tentacles affect risk beyond the XP comparison."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Opening — Long Rest, Level 5, Iona Venn at Ledger House",
+              "name": "The Crown Commission and Private Stakes",
               "entries": [
                 "{@b OPENING:} The party can recover with a Long Rest and advance to level 5 after the Weavehouse rescue, before departing on the Crown expedition.",
                 "{@b JORD INTRODUCES THE NEW ARRIVAL:} {@i Jord walks through the inn door with a Tabaxi at his side. 'There you are! I wanted you to meet someone. This is [character name]. She's a druid, and I thought you lot ought to know one another.' He turns to her. 'These are the adventurers I told you about.'} The Tabaxi Druid can respond in a sentence or simply say hello. Iona Venn's commission follows, offering the same contract terms to everyone who joins.",
@@ -2054,104 +2023,28 @@
                 "{@b WRIT SIGNATURE:} Venn sets the public writ on the table with six blank lines for the participants. To the new Tabaxi, she asks, {@i 'And what name shall I put down for you?'} Each signatory is offered the same Crown contract terms.",
                 "{@b VENN'S INFORMATION:} Savin's Keep is ancient; monsters infest its foundations; a sea beast blocks shipping; an old military approach remains. Venn provides a schematic of the entrance and two days of rations. She knows no complete monster roster and has no confirmed evidence of a magical source. Royal antiquarians may investigate afterward, officially as part of salvage cataloging.",
                 "{@b LIKELY QUESTIONS:} 'Why us?' They survived Kellan's Well, and soldiers cannot be spared for an uncertain underground expedition. 'Why not sail?' The beast has driven off traffic; the Crown will not risk a supply boat. 'What's inside?' Ruined foundations, flooded chambers and creatures, without a reliable room-by-room plan. 'What if the beast remains?' Occupation cannot be confirmed until supply vessels can approach. 'Can we refuse?' Venn reacts professionally; the offer can be declined.",
-                "{@b DM-ONLY PURPOSE:} The Crown's military objective is genuine. A separate confidential order instructs its later survey team to collect testimony and antiquities concerning the old city's unexplained magic. Venn keeps that order confidential; the public Crown writ mentions only the fortress and harbor mission."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Player Handout — Crown Recommissioning Writ (Public Only)",
-              "entries": [
+                "{@b DM-ONLY PURPOSE:} The Crown's military objective is genuine. A separate confidential order instructs its later survey team to collect testimony and antiquities concerning the old city's unexplained magic. Venn keeps that order confidential; the public Crown writ mentions only the fortress and harbor mission.",
                 "ROYAL RECOMMISSIONING WRIT — SAVIN'S KEEP",
                 "By authority of Prince Reginald Stucky, the undersigned adventurers are commissioned to enter the ancient approach to Savin's Keep, remove or neutralize the monsters occupying the keep's foundations, and restore access sufficient for the Crown to place a lawful garrison at its harbor fortification.",
                 "The harbor creature preventing ordinary passage must be dealt with by practicable means so that supply vessels may approach. Destruction of the creature is not expressly required.",
                 "Upon verification by the Crown's appointed officer, the Crown shall pay each named participant one hundred gold pieces, subject to any written approved amendment. Completion counts as one paid term of Pepper's outstanding service.",
                 "Signed, Deputy Commissioner Iona Venn, Koven House, Bellweather.",
-                "Participating adventurers: (1) __________  (2) __________  (3) __________  (4) __________  (5) __________  (6) __________. Written amendment, if authorized: __________."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Jord — The Private Conversation",
-              "entries": [
+                "Participating adventurers: (1) __________  (2) __________  (3) __________  (4) __________  (5) __________  (6) __________. Written amendment, if authorized: __________.",
                 "{@b JORD:} The 86-year-old gnome merchant has sandy hair, spectacles and a patched, overstuffed coat. The party returned his horse and strongbox; he later gave Jarrock the Hat of Disguise used at Weavehouse. His 20% shop discount and friendship are genuine. His role in the Crown's takeover and indentured-labor trade remains hidden from the party.",
                 "{@b WHEN:} As the party prepares at Ledger House, Jord requests a private word with one or more adventurers. He wants useful historical records or a copy of them; his request is independent of the Crown's contract.",
                 "{@b SUGGESTED LINE:} {@i 'Last place the old city held, isn't it? People leave things behind when they're frightened. Records, odd little treasures, stories they couldn't make sense of. The Crown's very interested in Bellweather's strange history. So am I. If you see something about that old magic, remember your friend Jord before it vanishes into a royal cabinet.'}",
-                "{@b WHAT HE KNOWS:} Jord has heard rumors of old Bellweather's strange magic and suspects the last redoubt preserved evidence. He has not located the Radiant Well or any surviving record. If questioned, he calls it a merchant's curiosity and admits he prefers a discovery in his hands rather than in a royal cabinet. He might exchange goods or future favors for useful copies; no price has been agreed."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "The Sea Beast — Why Ships Cannot Reach Savin's Keep",
-              "entries": [
+                "{@b WHAT HE KNOWS:} Jord has heard rumors of old Bellweather's strange magic and suspects the last redoubt preserved evidence. He has not located the Radiant Well or any surviving record. If questioned, he calls it a merchant's curiosity and admits he prefers a discovery in his hands rather than in a royal cabinet. He might exchange goods or future favors for useful copies; no price has been agreed.",
                 "{@b FIRST SIGHT:} From the sea-facing approach, the party sees a moving ridge beyond the breakers, then something immense twisting around the channel markers. Fishing boats lie hauled ashore; a broken harbor spar is lodged high in ruined masonry. The beast patrols the water between Bellweather and Savin's island.",
                 "{@b OBSERVED BEHAVIOR:} The sea hunter investigates deep rhythmic sounds and splashes and moves toward offshore waters when sustained high-pitched resonance carries over the waves. Its exact species and origin are unknown.",
-                "{@b OTHER APPROACHES:} Venn's old military tunnel is the reliable route to the island. Flight, a coastal detour, spells or a ship diversion are possible with their ordinary risks and costs. Crown captains and fishermen will not knowingly sacrifice their boats. The lower keep remains accessible to explorers who reach the island another way."
+                "{@b OTHER APPROACHES:} Venn's old military tunnel is the reliable route to the island. Flight, a coastal detour, spells or a ship diversion are possible with their ordinary risks and costs. Crown captains and fishermen will not knowingly sacrifice their boats. The lower keep remains accessible to explorers who reach the island another way.",
+                "{@b REWARD:} One hundred gp per person, negotiable to one hundred twenty-five only with Iona Venn's written approval, after the Crown verifies success. Pepper earns one paid service credit on verification, not on accepting the job.",
+                "{@b NO SECRET SPOILERS:} The Crown's confidential interest in ancient magical records is DM-only. The public writ claims defense and harbor resupply. The Crown does not know the Radiant Well is the source of power."
               ]
             },
             {
               "type": "entries",
-              "name": "Two Days Through the Ancient Tunnels — Route and Clock",
+              "name": "Environmental Features, Navigation and Maps",
               "entries": [
-                "{@b ROUTE:} The passage is an old coastal defense network of inspection ways, blocked shafts, flooded galleries and long switchbacks, ending in a final crossing beneath the strait. Ordinary travel and searching take roughly two days.",
-                "{@b ENTRANCE HATCH:} An old military service hatch stands beyond the Eastern Ruins side of Bellweather, outside the walls on the coast road. Open its rusted lock with DC13 Dexterity (thieves' tools), DC15 Strength (Athletics) or one hour of work on the hinge pins. Spells and other physical approaches work according to their effects. Original-city masonry marks the entrance.",
-                "{@b ROUTE CLOCK:} Day 1: service hatch, long ruined galleries, optional T1 hunting pack and T3 watch station after roughly eight hours of movement and searching. Night: Long Rest at T3 when eligible (see T3 clock). Day 2: T4 drowned pressure chamber, T2 Spindle Chasm and the final enclosed crossing to entrance B in L1 Fallen Court. Slower or unusually rapid travel changes arrival time.",
-                "{@b NAVIGATION:} Three-notched KEEPWARD arrows and old signal housings identify the route. Side passages eventually reconnect; old marks, drafts and water flow indicate the return. DC13 Survival or Investigation saves one hour at a wrong junction; failure means a one-hour detour.",
-                "{@b CONDITIONS:} The galleries are dark, with occasional ventilation shafts and fresh-drip cisterns. Venn supplies two days' rations. Navigable passages have breathable air, although some sealed side chambers are stale.",
-                "{@b HISTORY:} These tunnels date to original Bellweather, before the later council and Crown settlement. The present-day sea beast's blockade does not explain the ancient collapse. The tunnel predators have no established ties to the Weavehouse, Jord, Iron Covenant or Radiant Well."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "T1 — Day-One Collapsed Gallery",
-              "entries": [
-                "{@b READ ALOUD:} {@i A cracked gallery widens between fallen spear racks. Fine animal tracks cross boot prints beneath salt-furred stone. Far down the passage, something scratches at masonry, then stops listening as your light reaches it.}",
-                "{@b FRESH TRACKS:} On the approach to T1, three sets of wolf tracks lead toward the gallery, one making noticeably deeper prints. A character who inspects the ground can tell their number and direction without a check. The deeper prints alone do not identify a Werewolf.",
-                "{@b OPTIONAL PACK / MINIS:} 1 {@creature Werewolf|XMM} (#118, P15 back top right; CR3/700 XP; AC15/71 HP), 1 {@creature Wolf|XMM} (#102 Gray Wolf, P13 back top right; CR1/4/50 XP; AC12/11 HP), and 1 {@creature Wolf|XMM} (#105 Dark Wolf, P14 front top left; same statistics as #102). Total 800 XP. #118 is a feral Werewolf in Medium wolf form, hunting with the two normal wolves.",
-                "{@b MAP / MAINTENANCE DRAIN:} T1 occupies GLOBAL C1–22/R2–15 (22×14 squares; 110×70 ft). Boulders provide cover. The party enters from WEST C1/R8 and leaves through EAST C22/R8. The separate 4-ft-wide, masonry-enclosed drain has an intake beside the western approach, outside the pack's hunting area. Its 100-ft crawl rejoins the main passage beyond the eastern exit, providing a genuine route around the gallery and its wolves.",
-                "{@b FERAL PACK / 2024 RULES:} Werewolf #118 remains in Medium wolf form (Speed 40 ft.; one 5-ft square) and uses {@creature Werewolf|XMM} statistics. Pack Tactics grants Advantage when an ally within 5 ft of the target isn't Incapacitated. Multiattack: two Scratch attacks, with one replaceable by Bite. Bite: a Humanoid makes a DC12 Constitution save; on a failure it is cursed and, if reduced to 0 HP while cursed, instead becomes a Werewolf with 10 HP under DM control. On a success it is immune to this particular Werewolf's curse for 24 hours. Ordinary {@creature Wolf|XMM} Bite knocks Medium-or-smaller targets Prone. The pack stalks, growls, attacks and may retreat when injured.",
-                "{@b SALVAGE:} Rusted original-city garrison emblems, 50 ft of silk rope and a usable lantern. No coins."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "T3 — Dry Watch Station / Long Rest",
-              "entries": [
-                "{@b POSITION:} The dry watch station lies beyond T1 after many hours of travel. On the Session 7 map it occupies GLOBAL C25–46/R2–15 (22×14 squares), a separate location from the other illustrated panels. Six bunks, a dry cistern, a barred exit and working ventilation make it suitable for an overnight camp.",
-                "{@b REVEAL:} {@i Six narrow stone bunks surround a dry cistern. The names were chiseled away long ago; a watch order reads 'Remain at your posts until relieved.'}",
-                "{@b USE AND REST CLOCK:} A Long Rest can begin at least 16 hours after the prior Long Rest ended under the 2024 rules. For example, if the Ledger House rest ended at 6 a.m., the next may begin at 10 p.m. The party can spend the intervening time on travel, food, exploration, watch or waiting at the station. There is no scheduled ambush; the inscribed watch order is mundane."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "T4 — Day-Two Drowned Passage (Pressure Chamber and Emergency Overflow Room)",
-              "entries": [
-                "{@b READ ALOUD:} {@i The flooded passage narrows between walls streaked with salt. High above you, seaweed is caught just below the ceiling. Two heavy stone frames interrupt the corridor, their hanging slabs scored with narrow slots. Counterweight chains vanish into the roof. Beyond the first frame, the floor is divided by deep, precise seams. A small door and a lever sit along the left wall. A low, rolling impact sounds somewhere within the stone, and the water around your boots trembles.}",
-                "{@b LAYOUT AND CLUES:} Day 2, between T3 and T2. A single 120-ft-long, 10-ft-wide, 8-ft-high KEEPWARD passage contains a 40-ft pressure chamber from ft 35–75, with slitted bulkheads at both ends. Approach ft 0–35 and onward passage ft 75–120 remain outside the chamber. Solid masonry blocks any walk-around; this is the main tunnel. Water begins 18 inches deep. Salt marks, trapped driftwood and seaweed near the ceiling show it can reach 8 ft. Floor seams, pressure counterweights, narrow bulkhead slits and OPEN/CLOSED water-diversion symbols are visible. DC12 Investigation or relevant tools identifies the weight-sensitive plate; the physical evidence is visible regardless of that check. Run this without a separate tactical map.",
-                "{@b SIDE ROOM AND DRAIN POSITION:} Within the chamber, the LEFT wall has an emergency WATER drain at ft 50, lower lip exactly 2 ft above the floor, with a lever on the chamber side and another shutoff accessible from the side room. At ft 55 a separate person-sized watertight door opens into the 20×15-ft emergency overflow room. The drain leads to a grated collection trench and lower cistern, then an independent outlet; it cannot fit a character. The room has a dry raised platform holding all six, a high air vent and a latchable door. Its only person-sized doorway returns to the pressure chamber; it cannot bypass the far bulkhead.",
-                "{@b TRIGGER AND BULKHEADS:} The pressure plate trips under the combined weight of ALL SIX party members and their gear while they stand on it together. For this party, any group of five or fewer stays below threshold; individual weights need not be calculated. The sixth entrant depresses the plate: counterweights drop BOTH slitted bulkheads at ft 35/75 and open the upstream tide-feed sluice. Both person-sized exits close without crushing occupants. Water enters through roughly 2-inch-high slots, too small even for a Small character, faster than it drains downstream. The interior remains 40×10 ft. With fewer than six on the plate, gates remain open, the feed remains shut and the water stays shallow. On pressure equalization, the automatic counterweight reset lifts BOTH gates even if occupants remain on the plate; the plate re-arms only after unloading and loading again.",
-                "{@b SURGE CLOCK:} When the six-person threshold trips with emergency drain shut, water reaches these depths at the END of successive rounds: Round 1 = 2 ft; Round 2 = 5 ft; Round 3 = 8 ft, at the ceiling. Roll initiative only if six-second actions need ordering. The chamber stays full through its peak-pressure interval; the main entrance approach and onward KEEPWARD passage are outside the enclosed surge. Old counterweights groan and the resonance changes as pressure builds. A relief channel can empty the chamber to breathable depth (2 ft or less) within a single six-second turn; its hidden last-second timing is keyed below.",
-                "{@b EMERGENCY DRAIN OPERATION:} The chamber-side lever is stiff: one action plus DC13 Dexterity with thieves' tools, DC15 Strength (Athletics), or an effective tool/spell solution frees it. A failed attempt costs one action, not the lever. Thereafter each operation takes one action; the overflow-room shutoff also takes one action. If opened before the surge, the pressure chamber stays about 2–3 ft deep. If opened after the chamber fills, water visibly begins dropping at the end of the NEXT round and reaches 2–3 ft after TWO more rounds, assuming the outlet stays clear. Equalization then resets both bulkheads. Opening the drain sends a violent flow through the overflow room's collection trench; its raised platform is not a safe shelter while that intake runs unless occupants protect themselves from the torrent.",
-                "{@b SEALED OVERFLOW SHELTER:} From within the chamber, characters can enter the ft 55 door, close the drain from its inside shutoff, latch the watertight door and stand on the raised platform in breathable air. With the intake closed, the shelter remains dry while the main chamber floods. The high vent stays above the flood line. When the main pressure cycle releases and both bulkheads rise, they return through that same door and continue along the chamber. The shelter has no exit into the far passage.",
-                "{@b OTHER PHYSICAL SOLUTIONS:} Staggered groups of five or fewer can simply walk through; no trigger or surge occurs and all six can eventually reach the other side. A crowbar and brace with DC15 Strength (Athletics), or DC15 thieves' tools, can unlatch a shutter before pressure builds; water pressure resists lifting an unlatched slab while unequalized. Wedging, suitable magic, Water Breathing, swimming and other credible approaches use the same physical layout. They succeed when they actually overcome the mechanism, without requiring its flood scene.",
-                "{@b WATER MOVEMENT AND SUFFOCATION:} In shallow water use Difficult Terrain (an extra foot per foot). Swimming without a Swim Speed costs an extra foot per foot; when swimming through Difficult Terrain, the 2024 rules add two extra feet per foot. In forceful moving water, a genuinely hazardous maneuver can require DC12 Strength (Athletics) or Dexterity (Acrobatics) to hold position; a failure pushes up to 10 ft, possibly Prone, with 1d6 bludgeoning only on an actual collision. Track breath only when mouth and nose submerge: 1 + Constitution modifier minutes, minimum 30 seconds. After breath runs out, 2024 Suffocation adds one Exhaustion level at each turn's end until breathing resumes; suffocation-caused Exhaustion clears upon breathing again.",
-                "{@b DM-ONLY LAST-SECOND AUTOMATIC RELIEF:} This trap should feel potentially fatal but cause no drowning death. Secretly track individual breath duration and total Exhaustion, including levels present before this scene. If no solution has freed the submerged characters, release the ancient overpressure valve at the START of the turn on which the first character otherwise would reach SIX total Exhaustion levels at turn's end. The first threatened character may have reached five levels by then. A deep crack shakes the walls, the relief channel roars, the water drops to 2 ft or less within that turn, and both slitted gates retract. Everyone can breathe before a lethal sixth level occurs. This is a pressure-cycle event, not a mechanism detecting character health. Successful draining, sheltering, staged crossings or other solutions resolve immediately instead. The party continues toward T2 Spindle Chasm."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "T2 — Day-Two Spindle Chasm",
-              "entries": [
-                "{@b READ ALOUD:} {@i The old bridge stops at a torn edge above darkness. Pale stalagmites grow from the far wall, and two distant silhouettes unfold wings above the shaft. Below, a maintenance ladder descends into blackness.}",
-                "{@b MONSTERS / OWNED MINIS:} 1 {@creature Roper|XMM} (#137, P18 front top left; CR5/1,800 XP; AC20/93 HP), plus 2 {@creature Harpy|XMM} (#113 blue wings, P15 front top left; #114 orange wings, P15 front top right; CR1/200 XP, AC11/38 HP each). Total 2,200 XP.",
-                "{@b CHASM / STARTING POSITIONS:} Panel GLOBAL C1–46/R18–33. An impassable 15-ft-wide gap occupies C23–25/R18–33 at bridge elevation, with broken bridge stubs at C15–22 and C26–34 near R25–27. The stone floor is 30 ft below bridge level, including beneath the broken bridge (normally 3d6 falling damage). A falling creature lands on the floor directly below its horizontal position. The lower route runs from near-bank ladder/ramp C19/R30 to a foot crossing around R32 and up far-bank ladder/ramp C29/R30. Roper #137 occupies C32–33/R23–24 (Large, 2×2), on the far ledge at bridge elevation. Harpy #113 starts C28/R20, 15 ft above bridge elevation; #114 starts C41/R30, 30 ft above bridge elevation.",
-                "{@b COMBAT / 2024 RULES:} {@creature Roper|XMM}: two Tentacles (+7, 60-ft reach), Reel (pull each grappled target up to 30 ft straight toward it), then two Bites (+7, 5-ft reach) if in range. Tentacle hits Grapple (escape DC14) and Poison until escape. Each tentacle is independently attackable (AC20, 10 HP, immune to Poison/Psychic); destroying it releases its captive and it regrows at the start of the Roper's next turn. {@creature Harpy|XMM} Luring Song: DC11 Wisdom save for Humanoids/Giants in its 300-ft Emanation at song's start; sustained by Concentration. On failure, Charmed and Incapacitated, moving toward that Harpy. The target ignores other Harpies' songs and repeats its save at turn's end, before entering damaging terrain, and when damaged by someone other than that Harpy. A success grants 24-hour immunity to that Harpy's song."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "MAP MASTER — 48×36 Session Maps",
-              "entries": [
-                "{@b BATTLE-MAT FILES:} Use one 48×36 grid mat for each session, redrawing between them. Session 7: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg and matching PLAYER SVG. Session 8: Savins_Keep_48x36_v7_Session8_Keep_DM.svg and matching PLAYER SVG. Files and PNG counterparts are in assets/savins_keep/. Each square is 5 ft.",
                 {
                   "type": "gallery",
                   "images": [
@@ -2182,202 +2075,136 @@
                       },
                       "width": 2016,
                       "height": 1512
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_DM.svg"
-                      },
-                      "imageType": "map",
-                      "title": "Session 8 — Savin's Keep (DM map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_PLAYER.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "Session 8 — Savin's Keep (player map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
                     }
                   ]
                 },
-                "{@b SESSION 7 PANEL LOCATIONS (GLOBAL GRID):} T1 Collapsed Gallery C1–22/R2–15; T3 Dry Watch Station C25–46/R2–15; T2 Spindle Chasm C1–46/R18–33. The panels represent distant locations along the two-day route, not connecting rooms. Encounter-specific elevations, entrances, exits and hazards are keyed in T1–T4.",
-                "{@b SESSION 8 FORTRESS FLOOR POSITIONS (GLOBAL 0-BASED):} Upper Keep C1–22/R2–33 = **22×32** squares. Underkeep C25–46/R2–33 = **22×32** squares. The two panels are stacked floors represented side-by-side for DM convenience, NOT adjacent ground-level buildings. Both are substantially larger than the prior 21×19 floor footprints. Erase/retrace only between Session 7 and Session 8; there is no need to redraw between the upper and lower keep during Session 8.",
-                "{@b EXACT VERTICAL STAIR A CHECK:} Upper U10 and lower L14 have identical 2×2 stair footprints at LOCAL C18–19/R29–30. U10 shares an actual doorway into U4 Mess from LOCAL C17/R30; L14 shares a doorway with L13 dry bypass across LOCAL C17/R29, and another entrance from L9 at LOCAL C20/R27→R28. Both connected floors have no isolated stair cells. Exterior U1 gate G is upper LOCAL C0/R28; the two-day military tunnel emerges into underkeep L1 entrance B at lower LOCAL C0/R29.",
-                "{@b UPPER ROOM KEY AND COORDINATES:} U1 Gate local x0–5/y26–31, U2 Guardroom x0–5/y21–25; U3 Beacon Court/Resonator x6–17/y11–20; U4 Mess Hall x6–17/y21–31; U5 Kitchen x0–5/y13–20; U6 Pantry x0–5/y8–12; U7 Shared Dorm (six bunks) x12–17/y0–10; U8 raised Harbor Watch x6–11/y0–10; U9 Water Governor x18–21/y25–28; U10 Stair A x18–21/y29–31; U11/U12/U14/U15 four separate Private Quarters on the east edge; U13 Seaward Horn Tower x0–5/y0–7. Actual door openings connect adjacent rooms; U3→U4, U4→U9/U10 and U8→U13 are present.",
-                "{@b LOWER ROOM KEY AND COORDINATES:} L1 Fallen Court x0–10/y25–31 (tunnel B); L2W Records West x6–10/y0–4; L2E Records East x14–17/y0–4; L2 VOID is the 15-ft-wide x11–13/y0–4 missing bridge (lower alternate through maze); L3 Guard Niche x0–5/y0–7; L4 Sealed Archive x18–21/y0–9; L5 Jailer Post x0–5/y8–13; L6 Old Prison x6–10/y5–15; L7 Provisions x0–5/y14–24; L8 Armory x11–15/y18–24; L9 Tide Engine x16–21/y18–27; L10 Sealed Watch Vault x18–21/y10–17 (noncombat); L11 Flooded Sump x11–15/y25–31; L12 Broken Maze x11–17/y5–17; L13 Dry Bypass x16–17/y28–31; L14 Stair A x18–21/y28–31; L15 linking passage x6–10/y16–24.",
-                "{@b VERIFIED ROUTES:} Exact cell/door graph traversal on newly drawn map: **704/704 upper-floor cells** accessible from U1 Gate, **689/689 lower-floor walkable cells** accessible from B after excluding the 15 void cells of the ruined records walkway. The upper stair A is reached in 21 grid steps from the gate; lower stair A in 24 from entrance B, before difficult terrain or obstacles. L4 archive and all named rooms are reachable using actual amber doors. The lower alternative around the collapsed L2 bridge travels by L6 and L12 rather than jumping the 15-ft gap. Geometric door connectivity is verified, not monster-survival outcomes.",
-                "{@b TIDE ENGINE / WATER LINK:} The physical sluice lies along the shared L11/L9 room border between LOWER LOCAL C15/R26 and C16/R26. X cross-valve at local C17/R26 opens this one-square grated crossing. L9 contains the Troll #148 (map initial C18/R22); L11 holds Water Elemental #138 (initial C12/R28). Neither is instantly transported between rooms when X opens. The elemental crosses only using its normal movement, initiative, available space and 2024 Water Form rules.",
-                "{@b REVISIONS / SYMBOLS:} Pale walls stop travel, dashed amber marks are doorway edges, amber stair A is 2×2, the black record gap is impassable at records level, blue sump indicates flooded floor rather than a hard wall, light debris tiles in L12 suggest broken masonry/difficult terrain. DM map has miniature numbers and M-17; player map retains room boundaries but hides creatures and secrets. Mummy minis #84/#86 removed, L10 is the watch-equipment vault. The rooms can be copied once onto a dry-erase mat for each evening; no mandatory third map."
+                "{@b IMPORTANT:} The inherited SVGs contain T1 gallery, T3 watch station and T2 chasm as THREE SEPARATE LOCATIONS, not adjoining rooms; these are schematic art awaiting professional replacement. The pressure chamber was absent from the original battle map, so the text key below contains a printable 24×2-square floor description and side chamber.",
+                "{@b ROUTE:} The passage is an old coastal defense network of inspection ways, blocked shafts, flooded galleries and long switchbacks, ending in a final crossing beneath the strait. Ordinary travel and searching take roughly two days.",
+                "{@b ENTRANCE HATCH:} An old military service hatch stands beyond the Eastern Ruins side of Bellweather, outside the walls on the coast road. Open its rusted lock with DC13 Dexterity (thieves' tools), DC15 Strength (Athletics) or one hour of work on the hinge pins. Spells and other physical approaches work according to their effects. Original-city masonry marks the entrance.",
+                "{@b ROUTE CLOCK:} Day 1: service hatch, long ruined galleries, optional T1 hunting pack and T3 watch station after roughly eight hours of movement and searching. Night: Long Rest at T3 when eligible (see T3 clock). Day 2: T4 drowned pressure chamber, T2 Spindle Chasm and the final enclosed crossing to entrance B in L1 Fallen Court. Slower or unusually rapid travel changes arrival time.",
+                "{@b NAVIGATION:} Three-notched KEEPWARD arrows and old signal housings identify the route. Side passages eventually reconnect; old marks, drafts and water flow indicate the return. DC13 Survival or Investigation saves one hour at a wrong junction; failure means a one-hour detour.",
+                "{@b CONDITIONS:} The galleries are dark, with occasional ventilation shafts and fresh-drip cisterns. Venn supplies two days' rations. Navigable passages have breathable air, although some sealed side chambers are stale.",
+                "{@b HISTORY:} These tunnels date to original Bellweather, before the later council and Crown settlement. The present-day sea beast's blockade does not explain the ancient collapse. The tunnel predators have no established ties to the Weavehouse, Jord, Iron Covenant or Radiant Well.",
+                "{@b ROOM KEY:} P3 uses the inherited T1 panel, P5 the T3 panel, P8 the T2 panel. P2, P4, P6 and P9 are travel/interstitial scenes; P7 is the physical chamber described at P7. The three-note KEEPWARD marker can be found without a mandatory skill roll.",
+                "{@b FACING AND TIME:} The winding passages explain the long in-world distance, but never use the two-day duration as a substitute for actual encounters or discoveries."
               ]
             },
             {
               "type": "entries",
-              "name": "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
+              "name": "P1 — A Crown Writ and an Unofficial Request",
+              "entries": [
+                "{@b READ ALOUD (NEW):} {@i The letter has barely been unfolded when the deputy commissioner's finger comes to rest on the harbor seal. 'The keep is ours to defend,' she says, 'but nothing large enough to carry supplies has reached it alive. We'll pay those who can open the way.'}",
+                "{@b PEOPLE:} Iona Venn presents the official contract; Jord privately asks that useful documents be noticed. Venn is businesslike, Jord friendly and watchful. Their conflicting interests are not visibly connected.",
+                "{@b PLAYER OPTIONS:} Negotiate the actual contract with Venn, ask about the sea creature, make purchases or preparations, sign or decline. Jord's request is separate and carries no automatic payment.",
+                "{@b PLAYED EQUIPMENT CHANGE:} Pepper purchased one Polaroid camera and one 10-shot film pack from Jord; the old party's shop balance is updated. Another party can decide for themselves what to buy."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P2 — Old Military Hatch",
+              "entries": [
+                "{@b READ ALOUD (NEW):} {@i A line of broken stones marks an old military work along the Coast Road. The recessed hatch is salt-stained and half-packed with debris. Three notches have been chiseled above its lock.}",
+                "{@b ENTRY:} The ancient service hatch opens by DC 13 Dexterity (Thieves' Tools), DC 15 Strength (Athletics), or an hour removing hinge pins. Plausible spells and leverage also work. Failure costs time and makes noise, not permanent access denial.",
+                "{@b DISCOVERY:} Carved KEEPWARD marks are from original Bellweather, prior to the later Crown administration; they can guide the party throughout the tunnels.",
+                "{@b CONNECTION:} The hatch descends to switchback corridors that lead to P3. Air is breathable in the passable tunnel, and the three-notched markings repeat at each substantial junction."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P3 — Fallen Gallery and Maintenance Bypass",
+              "entries": [
+                "{@b READ ALOUD (NEW):} {@i Splintered spear racks lean between fallen stones. In the dust, three sets of canine prints curve toward the east, one distinctly heavier than the others. A shallow arched drain disappears beneath the collapse.}",
+                "{@b ROOM:} Use the T1 gallery panel only for ruins, tracks and scavenging. The wolf creatures are NOT HERE in the played-canon version. An open approach enters from the west, with an eastern exit; a 4-foot enclosed bypass drain joins the route beyond.",
+                "{@b OPTIONS:} Inspect tracks, examine abandoned emblems, traverse the open gallery, or crawl through the drain. A fast-moving or encumbered PC crossing a visibly shaky rock pile can make DC 12 Athletics to keep secure footing; slower, deliberate passage needs no check.",
+                "{@b PHYSICAL ITEMS:} 50 feet of usable silk rope and one lantern from the original prep, if taken in this standalone adaptation. The historical played party reported no discovered treasure.",
+                "{@b CONNECTION:} The route continues east toward a junction and eventually the barracks. T1 does not physically connect on the battle mat to T3."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P4 — Signal Junction (NEW ADAPTATION)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Three ancient direction arrows converge at a silent bronze signal box. A spring-loaded indicator still points toward the harbor, though water has dripped onto its mechanism for years. Scratched into the frame: KEEPWARD / RELIEF / RETURN.}",
+                "{@b THREE ROUTES:} A marked keeper corridor goes directly to P5. A lower service passage runs beneath a collapsed area and rejoins the same point; it takes longer but permits hiding from anything walking the main route. A blocked ventilation shaft leads back toward P3 and is not a third secret destination.",
+                "{@b PLAYER ACTIONS:} Turn the seized indicator using a light lever, pry bar or DC 12 Dexterity with tools. It shows that pressure tides sometimes reverse. A character who simply inspects the arrows understands where the paths reconnect; a check reveals a maintenance note about sealing flood doors under combined weight.",
+                "{@b CONSEQUENCE:} Repairing the signal allows a later party to orient and choose the less flooded passage. Leaving it broken means they still reach the barracks, but may need to compare old direction arrows at P6. There is no mysterious invisible hazard or new monster here.",
+                "{@b STATUS:} All of P4 is new adaptation content for portable publication; it is not a clue the actual party has already seen."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P5 — Dry Barracks and the Wolves",
+              "entries": [
+                "{@b READ ALOUD (NEW):} {@i Six narrow stone bunks surround a dry cistern. A watch order remains on the wall: 'Remain at your posts until relieved.' A low growl comes from the bunks, answered by two others in the dark.}",
+                "{@b ENCOUNTER:} One {@creature Werewolf|XMM} in wolf form, miniature #118, and two ordinary {@creature Wolf|XMM}, miniatures #102 and #105. All three initially appear to be wolves. Use the real 2024 monster rules, including lycanthropy curse and ordinary Wolf tactics.",
+                "{@b MAP:} Use the T3 watch-station portion of the inherited map. The drawn panel is large, but a 10×12-square active footprint around six bunks and the cistern keeps this three-creature fight focused. Place an obvious entrance and exit at opposite ends of that space, with two bunk obstacles providing cover.",
+                "{@b RESPONSE:} The pack defends a shelter and may be distracted with food, avoided by a real side route if established, or driven off. They do not automatically pursue the party all the way to the sea fortress.",
+                "{@b DISCOVERY:} The old watch order is legible without a successful roll. It establishes a recurring phrase that the unknown voice later repeats. It does not identify that voice.",
+                "{@b REST:} The ventilation and dryness make this a possible Long Rest site, but timing restrictions from 2024 rules apply. No mandatory night ambush. The historical party did not report resting overnight."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P6 — Tide-Scratched Passage (NEW ADAPTATION)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Salt stains climb far above head height. Waterlogged sticks protrude from cracks in the ceiling, and the walls carry repeated symbols of paired gates and a narrow drain.}",
+                "{@b WARNING:} Anybody taking a moment can see the passage has been submerged nearly to its ceiling. Investigation DC 12 tells how the water-mark level corresponds to pressure gates and relief channels, without giving away the exact surge timing.",
+                "{@b INTERACTION:} The party may decide to stagger marching groups, attach ropes or carry equipment through first. Those choices matter at P7 because the trap's trigger is the combined weight of all six original PCs.",
+                "{@b OPTIONAL SUPPLY:} A damaged maintenance shelf contains a sound crowbar and spare cord (new adaptation), useful for experimenting at the chamber but not a prescribed solution.",
+                "{@b CONNECTION:} After the corridor bends, the slitted pressure gates become visible at P7."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P7 — Drowned Passage and Emergency Overflow",
+              "entries": [
+                "{@b READ ALOUD:} {@i The flooded passage narrows between walls streaked with salt. High above you, seaweed is caught just below the ceiling. Two heavy stone frames interrupt the corridor, their hanging slabs scored with narrow slots. Counterweight chains vanish into the roof. Beyond the first frame, the floor is divided by deep, precise seams. A small door and a lever sit along the left wall. A low, rolling impact sounds somewhere within the stone, and the water around your boots trembles.}",
+                "{@b LAYOUT AND CLUES:} Day 2, between T3 and T2. A single 120-ft-long, 10-ft-wide, 8-ft-high KEEPWARD passage contains a 40-ft pressure chamber from ft 35–75, with slitted bulkheads at both ends. Approach ft 0–35 and onward passage ft 75–120 remain outside the chamber. Solid masonry blocks any walk-around; this is the main tunnel. Water begins 18 inches deep. Salt marks, trapped driftwood and seaweed near the ceiling show it can reach 8 ft. Floor seams, pressure counterweights, narrow bulkhead slits and OPEN/CLOSED water-diversion symbols are visible. DC12 Investigation or relevant tools identifies the weight-sensitive plate; the physical evidence is visible regardless of that check. Run this without a separate tactical map.",
+                "{@b SIDE ROOM AND DRAIN POSITION:} Within the chamber, the LEFT wall has an emergency WATER drain at ft 50, lower lip exactly 2 ft above the floor, with a lever on the chamber side and another shutoff accessible from the side room. At ft 55 a separate person-sized watertight door opens into the 20×15-ft emergency overflow room. The drain leads to a grated collection trench and lower cistern, then an independent outlet; it cannot fit a character. The room has a dry raised platform holding all six, a high air vent and a latchable door. Its only person-sized doorway returns to the pressure chamber; it cannot bypass the far bulkhead.",
+                "{@b TRIGGER AND BULKHEADS:} The pressure plate trips under the combined weight of ALL SIX party members and their gear while they stand on it together. For this party, any group of five or fewer stays below threshold; individual weights need not be calculated. The sixth entrant depresses the plate: counterweights drop BOTH slitted bulkheads at ft 35/75 and open the upstream tide-feed sluice. Both person-sized exits close without crushing occupants. Water enters through roughly 2-inch-high slots, too small even for a Small character, faster than it drains downstream. The interior remains 40×10 ft. With fewer than six on the plate, gates remain open, the feed remains shut and the water stays shallow. On pressure equalization, the automatic counterweight reset lifts BOTH gates even if occupants remain on the plate; the plate re-arms only after unloading and loading again.",
+                "{@b SURGE CLOCK:} When the six-person threshold trips with emergency drain shut, water reaches these depths at the END of successive rounds: Round 1 = 2 ft; Round 2 = 5 ft; Round 3 = 8 ft, at the ceiling. Roll initiative only if six-second actions need ordering. The chamber stays full through its peak-pressure interval; the main entrance approach and onward KEEPWARD passage are outside the enclosed surge. Old counterweights groan and the resonance changes as pressure builds. A relief channel can empty the chamber to breathable depth (2 ft or less) within a single six-second turn; its hidden last-second timing is keyed below.",
+                "{@b EMERGENCY DRAIN OPERATION:} The chamber-side lever is stiff: one action plus DC13 Dexterity with thieves' tools, DC15 Strength (Athletics), or an effective tool/spell solution frees it. A failed attempt costs one action, not the lever. Thereafter each operation takes one action; the overflow-room shutoff also takes one action. If opened before the surge, the pressure chamber stays about 2–3 ft deep. If opened after the chamber fills, water visibly begins dropping at the end of the NEXT round and reaches 2–3 ft after TWO more rounds, assuming the outlet stays clear. Equalization then resets both bulkheads. Opening the drain sends a violent flow through the overflow room's collection trench; its raised platform is not a safe shelter while that intake runs unless occupants protect themselves from the torrent.",
+                "{@b SEALED OVERFLOW SHELTER:} From within the chamber, characters can enter the ft 55 door, close the drain from its inside shutoff, latch the watertight door and stand on the raised platform in breathable air. With the intake closed, the shelter remains dry while the main chamber floods. The high vent stays above the flood line. When the main pressure cycle releases and both bulkheads rise, they return through that same door and continue along the chamber. The shelter has no exit into the far passage.",
+                "{@b OTHER PHYSICAL SOLUTIONS:} Staggered groups of five or fewer can simply walk through; no trigger or surge occurs and all six can eventually reach the other side. A crowbar and brace with DC15 Strength (Athletics), or DC15 thieves' tools, can unlatch a shutter before pressure builds; water pressure resists lifting an unlatched slab while unequalized. Wedging, suitable magic, Water Breathing, swimming and other credible approaches use the same physical layout. They succeed when they actually overcome the mechanism, without requiring its flood scene.",
+                "{@b WATER MOVEMENT AND SUFFOCATION:} In shallow water use Difficult Terrain (an extra foot per foot). Swimming without a Swim Speed costs an extra foot per foot; when swimming through Difficult Terrain, the 2024 rules add two extra feet per foot. In forceful moving water, a genuinely hazardous maneuver can require DC12 Strength (Athletics) or Dexterity (Acrobatics) to hold position; a failure pushes up to 10 ft, possibly Prone, with 1d6 bludgeoning only on an actual collision. Track breath only when mouth and nose submerge: 1 + Constitution modifier minutes, minimum 30 seconds. After breath runs out, 2024 Suffocation adds one Exhaustion level at each turn's end until breathing resumes; suffocation-caused Exhaustion clears upon breathing again.",
+                "{@b DM-ONLY LAST-SECOND AUTOMATIC RELIEF:} This trap should feel potentially fatal but cause no drowning death. Secretly track individual breath duration and total Exhaustion, including levels present before this scene. If no solution has freed the submerged characters, release the ancient overpressure valve at the START of the turn on which the first character otherwise would reach SIX total Exhaustion levels at turn's end. The first threatened character may have reached five levels by then. A deep crack shakes the walls, the relief channel roars, the water drops to 2 ft or less within that turn, and both slitted gates retract. Everyone can breathe before a lethal sixth level occurs. This is a pressure-cycle event, not a mechanism detecting character health. Successful draining, sheltering, staged crossings or other solutions resolve immediately instead. The party continues toward T2 Spindle Chasm.",
+                "{@b TACTICAL LAYOUT:} Main passage 120 feet by 10 feet, or 24×2 five-foot squares. Pressure section from 35–75 feet, bulkheads at both ends. At 50 ft the left wall carries the low drain lever; at 55 ft a separate watertight door opens into a 20×15-ft side room with a raised platform and internal shutoff.",
+                "{@b RULES FOR THIS ADAPTATION:} All six original party members together trigger the pressure floor; groups of five or fewer can pass untrapped. Because a different adventuring group may have different party size and weight, scale the threshold to the full group present, but tell the DM what physical mechanism actually changes. Players who reason out staggered passage bypass the chamber fairly.",
+                "{@b PLAYED RESULT:} The party got into the side room as the water reached about three feet. Do not present the original secret last-second relief as a fully observed event when it was not played."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P8 — Spindle Chasm: Roper and Two Harpies",
+              "entries": [
+                "{@b READ ALOUD:} {@i The old bridge stops at a torn edge above darkness. Pale stalagmites grow from the far wall, and two distant silhouettes unfold wings above the shaft. Below, a maintenance ladder descends into blackness.}",
+                "{@b MONSTERS / OWNED MINIS:} 1 {@creature Roper|XMM} (#137, P18 front top left; CR5/1,800 XP; AC20/93 HP), plus 2 {@creature Harpy|XMM} (#113 blue wings, P15 front top left; #114 orange wings, P15 front top right; CR1/200 XP, AC11/38 HP each). Total 2,200 XP.",
+                "{@b CHASM / STARTING POSITIONS:} Panel GLOBAL C1–46/R18–33. An impassable 15-ft-wide gap occupies C23–25/R18–33 at bridge elevation, with broken bridge stubs at C15–22 and C26–34 near R25–27. The stone floor is 30 ft below bridge level, including beneath the broken bridge (normally 3d6 falling damage). A falling creature lands on the floor directly below its horizontal position. The lower route runs from near-bank ladder/ramp C19/R30 to a foot crossing around R32 and up far-bank ladder/ramp C29/R30. Roper #137 occupies C32–33/R23–24 (Large, 2×2), on the far ledge at bridge elevation. Harpy #113 starts C28/R20, 15 ft above bridge elevation; #114 starts C41/R30, 30 ft above bridge elevation.",
+                "{@b COMBAT / 2024 RULES:} {@creature Roper|XMM}: two Tentacles (+7, 60-ft reach), Reel (pull each grappled target up to 30 ft straight toward it), then two Bites (+7, 5-ft reach) if in range. Tentacle hits Grapple (escape DC14) and Poison until escape. Each tentacle is independently attackable (AC20, 10 HP, immune to Poison/Psychic); destroying it releases its captive and it regrows at the start of the Roper's next turn. {@creature Harpy|XMM} Luring Song: DC11 Wisdom save for Humanoids/Giants in its 300-ft Emanation at song's start; sustained by Concentration. On failure, Charmed and Incapacitated, moving toward that Harpy. The target ignores other Harpies' songs and repeats its save at turn's end, before entering damaging terrain, and when damaged by someone other than that Harpy. A success grants 24-hour immunity to that Harpy's song.",
+                "{@b WHY THE ARENA IS LARGER:} Here vertical movement, flying monsters and a 30-ft fall justify using a larger portion of the map. The crucial tactical triangle is bridge edge, Roper ledge and Harpies' airspace; empty perimeter squares are not a mandatory run-up.",
+                "{@b CREATIVITY:} Rope bridges, lower ramps, flying, cutting tentacles, disabling harpy song and movement-control spells all work by their normal mechanics. The Roper was actually ensnared at the table and Aaron cast Cloud of Daggers on it.",
+                "{@b TRANSITION:} The far passage reaches the island's old defenses. There is no extra compulsory enemy beyond the chasm to fill the timetable."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "P9 — Fallen Court and the Unanswered Watch",
               "entries": [
                 "{@b ARRIVAL:} The Day 2 tunnel emerges at underkeep entrance B into L1 Fallen Court. {@i A ruined court lies beneath the island fortress. Ancient shields still lean where old defenders stacked them. Saltwater catches the light beneath broken stairs, and far above the wind moans through a bronze horn.}",
                 "{@b SESSION 7 ENDING — READ ALOUD:} {@i For the first time in two days, you can hear the sea. Then you hear something else: footsteps. Slow and uneven, metal scraping against stone. From deeper in the darkness, a voice speaks. 'Remain at your posts until relieved.' The exact words carved into the watch station where you slept. The footsteps stop. 'Who comes to relieve us?'} End Session 7 on the question, before revealing the speaker. The source of the voice and footsteps is not yet established; resolve in Session 8 without assuming the Wight or another keyed creature is responsible.",
                 "{@b MAP:} On Session 8 keep-only map v7, L1 occupies LOWER LOCAL C0–10/R25–31; B is the open west entry at local C0/R29. L1 connects north into L15 via LOCAL C8/R25 and L7 at C3/R25, and east to flooded L11 at LOCAL C10/R28. From L15 the dry route goes through L8 Armory to L9 Tide Engine and L13/L14 stairs. L1 has no immediate triggered combat. The voice heard at the end of Session 7 does not add an enemy to the court or block ordinary exploration at the start of Session 8.",
-                "{@b HISTORY:} These are material signs of the ORIGINAL Bellweather's last defensive position, not the later reclaimed city or the Crown's forced-debt system. No Radiant Well proof in the court."
+                "{@b HISTORY:} These are material signs of the ORIGINAL Bellweather's last defensive position, not the later reclaimed city or the Crown's forced-debt system. No Radiant Well proof in the court.",
+                "{@b END:} A voice repeats the watch order and asks 'Who comes to relieve us?' The original party gasped, did not reply and stopped here. Do not reveal the speaker at the end of this chapter; independent DMs should continue with Chapter 8B.",
+                "{@b EXPEDITION TREASURE:} There is no automatically awarded gold or magic item along the passage. Crown contractual compensation only comes after later verification at Savin's Keep."
               ]
             },
             {
               "type": "entries",
-              "name": "D2 — Records Walk L2, L3 Guard Niche and Sealed Archive L4",
+              "name": "Finished Adventure Review",
               "entries": [
-                "{@b WALK:} Session 8 LOWER north records walk has L2W local x6–10/y0–4, the actual ruined 15-ft-wide gap x11–13/y0–4 (30-ft drop), and L2E x14–17/y0–4. Legal jumps/flight/ropes work. A physical alternate route connects L6→L12→L2E, so the east half of the walkway and L4 archive remain reachable when players avoid the gap.",
-                "{@b L3:} Guard niche is on-grid at LOWER LOCAL C0–5/R0–7 with a doorway into L5 and eastern link to L2W; old waterskins, field caliper, short rest if secured.",
-                "{@b L4 SEALED ARCHIVE:} The actual on-grid archive is LOWER LOCAL C18–21/R0–9, reachable from eastern L2E records at C17/R2→C18/R2 and from L10 watch vault below via shared door at C19/R9→R10. Wax-sealed ledgers, the Last Watch Account, old Transfer Register and the later accession label Marren Library M-17 survive. The {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB} is inside a waterproof tube. Search finds documents without a critical die roll; DC12 Investigation/History adds dating.",
-                "{@b PARTY CHOICE:} Copy, destroy, carry, tell the Crown, Jord, Brakkus or Brann. The Marren lead survives only if an actual copy does. Crown investigators can find unclaimed surviving documents several days later, not omnisciently know what was destroyed."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D2b — L5 Jailer Post and L6 Old Cellblock (Optional Undead Patrol)",
-              "entries": [
-                "{@b SITE:} L5 is the old jailer's post off the lower northwestern corridor; L6 is the prison cellblock, with real doorways and access onward to L12. A broken guard register and abandoned restraints survive. These were part of the last original-city defense, not Crown debt cells.",
-                "{@b OPTIONAL ENCOUNTER / OWNED MINIS:} 1 {@creature Wight|XMM} (#82, P11 front top right; CR3/700 XP, AC14 HP82) and 3 {@creature Skeleton|XMM} (#80 P10 back bottom right, #81 P11 front top left, #83 P11 front bottom left; CR1/4, 50 XP, AC14 HP13 each). Total 850 XP. This is an atmospheric minor combat for SIX level-5 PCs, not a boss, and it isn't required for operating the harbor machinery.",
-                "{@b BEHAVIOR:} The surviving dead perform fragments of old watch duty; the Wight carries an old garrison patrol strip with no new library lead. They respond to meaningful intrusion of the cellblock, not automatically to entering any nearby room. 2024 Wight Life Drain remains dangerous if it acts early. Darkvision and sight lines use actual walls and doors.",
-                "{@b FIREBALL STRESS TEST:} A 28-damage Fireball kills all three 13-HP skeletons caught in the area even if they make successful Dex saves (14 damage); if Wight fails it drops 82→54. An 18-damage failed-save third-level Shatter drops it to 36 only if also within range. The battle is extremely short if the six PCs focus-fire and the enemies start grouped. Keep established starting squares; no forced survival.",
-                "{@b EXPLORE:} Dust, skeletonized records and scratched names can communicate the original defense. The significant LAST WATCH ACCOUNT and actual transfer register are in L4, not secretly behind this optional encounter."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "HANDOUT 1 — Last Watch Account (Ancient; Partly Ruined)",
-              "entries": [
-                "{@b PLAYER-FACING DOCUMENT:} {@i 'Day after day, fewer of us spoke alone. The millers rose when the night watch rose. Children answered questions that had not yet been asked. There were no shouted orders. A thousand people simply turned together, as though one thought had passed through them.'}",
-                "{@i 'We withdrew to the sea fortress, the last wall of our city. By dawn the western lamps had all gone dark. The old chronicle says that [NAME ILLEGIBLE — INK AND PARCHMENT DESTROYED] consumed the city.'}",
-                "{@i 'We held the gates until there was no one left to relieve us.'}",
-                "{@b DM EVIDENCE STANDARD:} A terrified old-city witness has written this. It does not establish that every resident acted that way, identify a spell or controller, name the destroyed word, or explain the Radiant Well. Players may investigate and argue about it. Detect Magic on the mundane surviving ink does not reveal the missing word; restoration magic or further research may reveal additional evidence, but the account alone cannot establish the source of the city's collapse."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "HANDOUT 2 — Transfer Register / Marren Library Lead",
-              "entries": [
-                "{@b PLAYER-FACING OLD REGISTER:} {@i 'Relief is not coming. Duplicate watch narratives, treatment notes, and the First-Day accounts are to be sent to the Marren collection in Bellweather. Keep no complete index in this fortress.'}",
-                "{@b LATER CATALOGUE SLIP (PHYSICALLY SEPARATE FROM ANCIENT PAGE):} A clerk from a LATER, RECLAIMED era annotated the register: {@i 'Marren Library. Restricted collection. Accessions marked M-17. Refer to the restricted catalogue, not the public reading shelves.'} This does NOT establish the hidden documents are still present now; the current library exists and its APPROVED DM MAP includes Restricted Stacks, area 8, and Storage, area 9. A concealed basement has NOT been established.",
-                "{@b ACTIONABLE FOR RESISTANCE:} The PARTY can tell Brakkus and Bishop Brann: Marren Library, restricted catalogue/collection accession M-17, First-Day accounts. It is specific enough that they can discreetly research the actual building before the Crown secures the shelves. Brakkus's Oghma devotion and librarian mother explain why he takes the clue seriously, not a secret preexisting relationship to the present library.",
-                "{@b IF PCs MISS BOTH ITEMS:} After the party reopens the keep, Crown investigators conduct an ordinary multi-day inventory of L4 and the upper U9 governor cabinet, FIND the surviving register and follow the same Marren lead. This happens OFFSCREEN through their legitimate search, not omniscient notice of party decisions. The party need not receive an automatic DM announcement, but observable royal inquiries and records requests can later alert Brakkus. If the PCs destroyed every copy, Crown recovery is not automatic; respond to what genuinely survives."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D3 — L9 Tide Engine, L13 Dry Bypass and Stair A Controls",
-              "entries": [
-                "{@b MAP:} On the dedicated Session 8 lower plan, L9 Tide Engine occupies LOCAL C16–21/R18–27, with W tide wheel at local C19/R21, X cross-valve C17/R26 and P keeper pin C20/R25. L8 Armory lies west at C11–15/R18–24 through a real door at C15/R22→C16/R22; L10 noncombat watch vault lies immediately north of the engine (C18–21/R10–17) and connects through a door at C19/R17→R18. L13 dry bypass lies south at C16–17/R28–31 and L14 stair A at C18–21/R28–31. From L9 a second doorway leads into L14 at C20/R27→R28.",
-                "{@b REVEAL:} {@i Huge bronze gears vanish into ancient masonry. A worn relief shows a wheel driving water through three horn-shaped instruments, the last aimed toward open water.}",
-                "{@b ENGINE CONTROLS:} P keeper pin at LOCAL C20/R25 holds the dormant tide wheel W in place; removing P takes one minute with mundane tools. Turning W at LOCAL C19/R21 then takes two creature actions, or one action with DC14 Strength (Athletics); suitable spells or tools can operate the mechanism. This primes the intake feeding the upper governor U9: the L9 gauge rises and the vertical supply pipe begins to thrum. Without this step, U9's controls can move but cannot build pressure, and its zero gauge points back to L9. X cross-valve at LOCAL C17/R26 opens the separate L11/L9 grated sluice with DC13 suitable tools or five minutes of oil; X governs the water route and possible Elemental passage, not the acoustic device's pressure supply. Engraved arrows WATER INTAKE (L9) → GOVERNOR (U9) → HORN (U13) → RESONATOR (U3) are visible on the machine. These mechanisms are old physical sea defenses, not Radiant Well magic.",
-                "{@b ENTRY & EXIT:} Stair A is not hard-locked behind killing the Troll or the Water Elemental. If jammed, a DC15 suitable tools/lever attempt or one-minute manual counterweight workaround opens it; failure consumes time, not access. No Hydra ring, no mandatory keeper kill. The Pearl of Power is in the original captain's counterweight case near lower L14, discoverable on physical inspection, not spawned as loot after monster death.",
-                "{@b TREASURE:} Two Potions of Healing, rope winch, brass tools, waterproof case and useful maintenance diagram. No coins."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D4 — L11 Flooded Sump (Water Elemental, Owned Mini #138)",
-              "entries": [
-                "{@b SETTING:} L11 is the smaller flooded sump at LOWER LOCAL C11–15/R25–31, with 6–8 ft pooled water, a dry chest lip, and pipes toward L9. The older Hydra cistern has been removed. The external sea leviathan never appears inside. Water Elemental #138 begins at LOCAL C12/R28 on the Session 8 v7 DM map.",
-                "{@b ROSTER / MINI:} 1 {@creature Water Elemental|XMM}, CR5/1800XP, AC14/114 HP, exact inventory mini #138 (P18 front top right). It formed in stagnant pressure channels and remains a water predator/elemental, NOT a Radiant Well guardian. Fire resistance means a failed-save 28-damage Fireball deals only 14, successful save 7; a failed-save Shatter averages 18 thunder damage. This is an optional Low-minus encounter for six level-5 PCs, not a multi-monster fight.",
-                "{@b TRIGGERS:} Disturbing its pool or opening the ancient tide engine may draw the Water Elemental out; otherwise travelers can avoid the sump. The elemental moves through physically accessible water or passages. The entirely dry lower route B→L1→L15→L8→L9→L13→L14 reaches the upper keep, so swimming or defeating this guardian is NOT a hard gate. The sluice at lower local boundary C15/R26→C16/R26 from L11 to L9 is a real grated water connection opened by the X cross-valve. Water Elemental #138 can flow through the opening toward Troll #148 in the engine using its normal Water Form and movement. This is the featured Session 8 engine encounter when both creatures enter the same battlefield and creates a possible 3,600 XP two-creature overlap (starting HP 114+94=208) if players activate the valve while both are active; neither monster is automatically allied and the Elemental does not teleport or receive a free turn.",
-                "{@b MAGIC ITEM:} {@item Cloak of the Manta Ray|XDMG} sits in waterproof maintainer's chest on dry edge, discoverable by exploring or draining the lip, not dependent on killing the elemental.",
-                "{@b RULES:} Follow actual 2024 water movement, Fire resistance, Slam effects, underwater fighting and lighting; no invented drowning timers."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D5 — L9 Tide Engine Troll and L10 Investigative Watch Vault",
-              "entries": [
-                "{@b FEATURED ENGINE THREAT (SESSION 8):} 1 {@creature Troll|XMM} (#148, P19 front bottom right; CR5/1,800 XP, AC15 HP94) resides in L9 around the machinery. It scavenged the abandoned lower keep and knows nothing of the old magical calamity. Its Regeneration restores 15 HP at the start of its turn unless it took Fire/Acid damage; run Loathsome Limbs as written with temporary markers if severed, rather than silently omitting that mechanic. The party's known Fireball/Fire Bolt can suppress regeneration. Six full level-5 PCs can focus down a lone Troll in a round under favorable initiative and rolls.",
-                "{@b IN-WORLD INTERACTION WITH L11:} Opening the real L11↔L9 sluice at lower local boundary C15/R26→C16/R26 can permit Water Elemental #138 (CR5/1,800 XP, AC14 HP114, Fire resistance) to move toward the running engine while the Troll remains. Combined 3,600 XP, 208 starting HP, a low-to-moderate six-PC encounter by the 2024 XP table. Both use legal actual movement, may obstruct/attack each other naturally, and are not magically allied or instant reinforcements. When X is shut, this is a Troll-only encounter unless PCs independently disturb the Elemental's pool.",
-                "{@b SPATIAL STRESS TEST:} On failed saves and average damage, Pepper Fireball 28 takes Troll 94→66, Elemental 114→100 (resistant to fire); Detritus's third-level Shatter for 18 would take them to 48 and 82 if BOTH are within its 10-ft radius and both fail Con saves. These damage results require actual area overlap, failed saves and favorable initiative; monster hit points remain those listed above.",
-                "{@b L10 — SEALED WATCH-EQUIPMENT VAULT, NO MONSTERS:} Remove the two Mummies (#84 and #86) from the roster completely. The actual room remains at lower LOCAL C18–21/R10–17 with intact doors and ordinary old storage locks. Inside: three disassembled bronze acoustic tuning sleeves, six empty slotted watch cases, and a water-ruined maintenance ledger. Nothing is magical or valuable as coin treasure; salt corrosion and garrison markings establish the original fort's practical engineering history.",
-                "{@b VAULT INVESTIGATION — USEFUL RESULT:} A complete metal tuning sleeve bears the engraving 'HARBOR / OPEN SEA' with matching alignment marks, and a hand-drawn governor-to-horn diagram survives on a backboard. Taking it to U13 can aid setting the seaward horn without trying the wrong direction. It duplicates, rather than replaces, clues readable at L9 and U13: finding the vault is useful but never an essential step. The six empty watch cases and defaced labels raise historical questions without establishing a cause for the collapse.",
-                "{@b ACCESS / OBJECTIVE:} From L9, a real closed door leads to L10; the stair A through L13/L14 remains accessible without opening L10 or winning any fight. Reasonably securing the garrison path and operating the acoustic device are the Crown's goals, not an extermination checklist. The vault has NO mummy encounter, resurrection trigger or second-wave combat."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Upper Savin's Keep — Expanded 22×32 Garrison, Aligned Stair A",
-              "entries": [
-                "{@b GEOMETRY:} Upper plan uses 22 local columns × 32 local rows on the Session 8 v7 keep-only map. Upper and underkeep are side-by-side on the mat but separate vertically in the world. U1 Gate C0–5/R26–31, U2 Guardroom C0–5/R21–25, U3 Beacon Court C6–17/R11–20, U4 Mess Hall C6–17/R21–31, U5 Kitchen C0–5/R13–20, U6 Pantry C0–5/R8–12, U7 six-bed Dorm C12–17/R0–10, U8 Harbor Watch C6–11/R0–10, U9 Governor C18–21/R25–28, U10 Stair A C18–21/R29–31, U11/U12/U14/U15 private east rooms, U13 Horn Tower C0–5/R0–7. Real amber door edges connect these rooms.",
-                "{@b VERTICAL STAIR A:} U10 and L14 share exact LOCAL 2×2 stair footprint C18–19/R29–30. From U10, door to U4 Mess at local C17/R30→C18/R30. On the lower floor L14 has east approach through L13 dry bypass. U1 exterior gate G at west C0/R28 remains independently reachable by actual connected corridors.",
-                "{@b WHAT THEY FIND:} Abandoned upper keep, wind-shattered dorm, kitchen, guardroom, four private quarters, elevated harbor watch, governor and bronze acoustic horn. This remains old Bellweather's final holdout. The keep is still empty of a Crown garrison.",
-                "{@b HARBOR DEVICES:} W tide wheel in lower L9 primes the intake; U9 water governor builds and regulates pressure, U13 turns the seaward horn toward open water, and U3 releases the central beacon/resonator's sound. From U8 the sea creature can be observed patrolling the harbor. The assembly is a physical acoustic decoy, not Radiant Well magic.",
-                "{@b ARCHIVE BACKUP:} A separate surviving later catalogue slip in U9's service cabinet names Marren Library Restricted Collection M-17; ordinary searching can find it. The Crown's later survey can also find still-intact records.",
-                "{@b U1 — Gate:} Salt-frosted gatehouse, warped inner winch and a fallen beam across one side of the approach. The original-city crest remains over the arch. The gate can be worked from inside with ordinary effort or tools; it opens onto the exterior keep, not a new route around the island tunnels. No occupants or combat trigger.",
-                "{@b U2 — Guardroom:} Two benches, empty spear sockets, a wall rack of rotted straps and a watch slate with the final shifts left unfinished. The main detail is how abruptly routine duties stopped; the slate provides atmosphere, not another mandatory clue. Its doorway leads back toward U1.",
-                "{@b U3 — Beacon Court / Resonator:} A broad, wind-scoured court containing the bronze resonator, its activating handle and lines of tuning vanes. The inscription reads: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} A pressure-fed line reaches the mechanism from below; when primed and aimed, one action releases the pulse as keyed in Final Puzzle.",
-                "{@b U4 — Mess Hall:} Long tables have splintered beneath a roof breach. Tin bowls are still stacked near the old serving hatch; an unfinished meal has become only dust and salt. This is the main route from Stair A (U10) toward U3 and U9, with its doors and corridor openings as drawn.",
-                "{@b U5 — Kitchen:} A cold brick hearth, two overturned cauldrons and a soot-blackened chimney provide cover and a possible place to shelter from the upper-floor wind. Its stoves are ordinary equipment; nothing here is required to operate the harbor machinery.",
-                "{@b U6 — Pantry:} Shelves sag under smashed pottery, ruined sacks and the remains of sealed garrison ration bins. A hand-marked stock tally indicates dwindling supplies during the final defense. No surviving food treasure or hidden coin cache.",
-                "{@b U7 — Shared Dormitory:} Six stone-supported bunks line a cracked wall. Bedding has decayed, leaving a row of abandoned wooden footlockers and painted troop identifiers. The beds and narrow aisles make this room usable for searching or shelter; it adds no newly named ancient-city witness.",
-                "{@b U8 — Harbor Watch:} The elevated lookout has an unobstructed view across the strait. The sea beast can be seen crossing the shipping approach, with the open-water direction clear from the coast and old sighting markers. From here the party can compare the creature's position before and after the acoustic lure.",
-                "{@b U9 — Water Governor:} A brass pressure gauge, governor wheel and service cabinet occupy this machinery room. With L9's tide wheel unprimed the gauge reads zero even if the upper wheel moves. After L9 is primed, two actions at the governor or one DC14 Strength (Athletics)/suitable tools attempt build usable pressure. A surviving catalogue slip in the cabinet identifies Marren Library, Restricted Collection M-17; it is an independent backup for the L4 register, not a new destination.",
-                "{@b U10 — Stair A:} The worn stair drops to lower L14 on the matching 2×2 footprint LOCAL C18–19/R29–30. Its upper doorway opens into U4. Dust and a collapsed rail show long abandonment, but the stair is physically passable once accessed; no extra keeper or defeat condition.",
-                "{@b U11 — Private Quarters:} A small room with a narrow bed, a peg for an officer's coat and a writing desk split by damp. A household inventory survives as illegible fragments, giving a view of ordinary life in the old garrison without introducing another lead.",
-                "{@b U12 — Private Quarters:} A surveyor's former room: chalked wall measurements, a broken straightedge and the underside of a folded, badly faded harbor outline. The shape of the channel and the distinction between harbor and open sea are still apparent, useful context for aiming U13.",
-                "{@b U13 — Seaward Horn Tower:} A heavy bronze acoustic horn rests on a pivoting mount beneath a weather-vane pointing toward open water. Its fixed marks distinguish HARBOR from OPEN SEA. Two adults can rotate it in about one minute; a DC13 suitable tools/Strength attempt can speed this. The horn is only aligned when it faces seaward; a signal is released from U3 once the whole system is prepared.",
-                "{@b U14 — Private Quarters:} A room of folded blankets, a cracked mirror and a neatly stacked pile of equipment tags. Several tags are marked for workers never relieved from duty. It supports the last-holdout atmosphere without naming the cause of Bellweather's disappearance.",
-                "{@b U15 — Private Quarters:} A bare chamber with a hand-carved tally of days above the bed and a view slit facing the ruined city. The tally ends abruptly. The old garrison left no useful coin treasure or extra magic item here."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Final Puzzle — L9 Intake → U9 Governor → U13 Horn → U3 Resonator",
-              "entries": [
-                "{@b PRINCIPLE:} The ancient ACOUSTIC TIDE-LURE is not Radiant Well magic. L9's tide wheel primes the water intake; U9's governor builds and regulates pressure; U13 aims the seaward bronze horn; U3 releases the resonator's pulse. The huge sea beast follows the moving rhythmic sound offshore, allowing ships to approach the keep. It is not a dungeon combat boss.",
-                "{@b CLUES:} L9 relief reads WATER → HORN → SEA. U9 corroded pictogram shows pressure governor. U13 weathervane points toward open water. U3 inscription: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} All main clues can be inspected without a single successful DC check. A DC12 Intelligence check expedites interpretation only.",
-                "{@b FOUR-STEP SEQUENCE:} (1) In L9 remove P keeper pin (one minute with tools) and turn W tide wheel (two creature actions, or one DC14 Strength [Athletics] action) to prime the intake. (2) In U9 build pressure with two suitable actions at the governor, or one DC14 Strength (Athletics)/appropriate tools attempt; its gauge stays at zero if L9 was not primed. (3) In U13 aim the horn toward OPEN WATER, about one minute for two adults or DC13 quick tools/Strength check. (4) In U3 release the resonator in one action while pressurized and aligned. A sustained seaward acoustic pulse draws the beast away from the harbor, visibly opening a route for ship resupply. Failed checks consume time; these mechanisms remain operable by ordinary effort, ingenuity or plausible magic.",
-                "{@b FAILURE AND AGENCY:} Pointing horn inward makes beast turn TOWARD the harbor, visibly and correctably; no instant fatal script. Other magic, sound tricks and alternative diversions work if physically plausible. If they leave equipment disabled, Crown engineers may later fix it and claim the result. No mandatory monster kill gates puzzle.",
-                "{@b LAYOUT:} The three devices are on actual current upper-room footprints U9, U13 and U3, with a walking route between all and matched Stair A in U10."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Dungeon Treasure and Supplies — No Coins; Current v7 Map Coordinates",
-              "entries": [
-                "{@b HARD LIMIT:} No coins, jewelry, hidden purses or sale-price treasure in tunnels or underkeep. Crown pay is distinct 600gp for six signers (up to 750gp after negotiated 125 each); Pepper gets ONE paid term only after proper verification.",
-                "{@b UNCOMMON ITEM 1:} {@item Cloak of the Manta Ray|XDMG} in waterproof maintainer chest on accessible L11 flooded sump lip. Can find without killing Water Elemental.",
-                "{@b UNCOMMON ITEM 2:} {@item Pearl of Power|XDMG} in ancient captain's counterweight case near matched lower stair A (L14). Open with tools or other clever physical means, never require Hydra keeper ring or Troll/Elemental victory.",
-                "{@b SCROLL:} {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB} (3rd-level, Uncommon) in L4 sealed archive tube, before entering sump if explored in that order. Correct normal class-list spell-scroll restrictions apply.",
-                "{@b GEAR:} Rope, pitons, lantern, two Potions of Healing, pry bar, foldable grapnel, maintenance diagrams. No 2014 raider goods from archived v5.30 adventure."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Clue and Faction Response Tracker — Brakkus, Brann, Jord, Crown",
-              "entries": [
-                "{@b REVELATION LEVEL 1:} The Last Watch Account makes old-city residents' shared behavior and an erased consuming name credible testimony, but not established cause. It cannot directly identify the Radiant Well, Varen Keep, a villain name or a mind-control engine. Any players who ask can distinguish the historic original city from later reclaimed Bellweather.",
-                "{@b REVELATION LEVEL 2 — THE ACTIONABLE LEAD:} The Transfer Register and later shelf notation identify Marren Library's Restricted Collection, accession M-17, as the next documented lead. The actual current Library (Chapter 9) has an APPROVED map with Restricted Stacks AREA 8 and Storage AREA 9; no secret basement, alternate temple archive, new librarians, or guaranteed magical item is placed there by this session. The transfer register may be old and the matching books may or may not survive; that uncertainty makes the next expedition meaningful.",
-                "{@b IF GIVEN TO BRANN AND BRAKKUS:} The resistance leaders can discreetly check or secure the library catalogue BEFORE the Crown's historical staff has public access. Brakkus knows knowledge and the value of books through Oghma and his mother; he does NOT secretly already know M-17. Bishop Brann can coordinate trusted community contacts, but the resistance is still emerging. Neither automatically starts a fully funded rebellion or steals the documents off screen without real work.",
-                "{@b IF GIVEN TO JORD:} He independently receives M-17 and can plan his next move, while maintaining his real friendly relationship. His hidden motives and precise knowledge remain unrevealed; he listens, asks questions and makes his own plans.",
-                "{@b IF GIVEN TO CROWN:} Iona Venn may forward papers to Koven House and royal scholars; these people have a practical political mandate to inspect old-city material. They will send staff to Marren Library through legitimate registry requests, possibly clashing with the resistance. The Crown still does NOT know the Radiant Well is the source.",
-                "{@b IF THE PARTY FINDS NOTHING:} Clearing the keep gives royal investigators physical access. Over several days they discover the unclaimed L4 archive or the upper U9 duplicate and recover the Marren Library lead themselves, then begin an ordinary registry request/visit. The party can later notice Crown messengers at the library or hear from Brann, provided that observation has a credible path. No forced metagame summary tells them what they missed.",
-                "{@b PLAYER CHOICE AND AGENCY:} They can copy the register, tell multiple patrons, withhold, falsify, destroy (real consequences), personally go to Marren Library, or prioritize other things. A mission success DOES NOT automatically mean they have given away their intelligence, and a failure to find it DOES NOT halt the campaign; it gives the Crown a head start."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Crown Verification, Pepper's Credit and Future Campaign",
-              "entries": [
-                "{@b WHAT SUCCESS LOOKS LIKE:} The lower keep can be used without resident monsters threatening the new garrison; the upper keep is accessible and enough of its mechanical defenses work for the royal engineers to occupy it; and the exterior sea beast has been drawn away or otherwise neutralized long enough that safe resupply can begin. A monster kill alone is not mission success, nor is finding the library record essential.",
-                "{@b VERIFICATION:} Crown officers arrive by a safer vessel or along the ancient approach after the party demonstrates opening access; they inspect the cleared route and horn mechanism over the next day(s), not instantly. They record completion and Venn/Koven House authorize the previously negotiated 100 gp per signatory (125 if amended) and ONE paid service credit for Pepper. No dungeon coin loot. Rescue, recovered records and alternate solutions affect faction reactions, while the Crown payment remains the negotiated amount.",
-                "{@b POLITICAL CONSEQUENCE:} The Crown truly gains the coastal fortress it wants, which improves its control of the occupied city. At the same time, royal scholars gain a legitimate pretext to inspect records from original Bellweather. The players might have advanced BOTH a public good (secure sea access) and an authoritarian intelligence objective; let them discover this through unfolding events, not omniscient narration.",
-                "{@b THE NEXT CHAPTER:} Marren Library is already Chapter 9 and has a real approved DM/player map. Its nine rooms include Librarian's Office 3, Restricted Stacks 8, Storage 9. The new M-17 lead gives the resistance a target; contents/current occupants, concealed architecture, and any link to the Radiant Well remain genuinely OPEN until developed. Varen Keep and the Radiant Well stay separately located; NEVER rename Savin's Keep to Varen Keep.",
-                "{@b STOP POINTS:} Planned Session 7 finishes in L1 Fallen Court with the words 'Remain at your posts until relieved,' followed by the unknown voice asking, 'Who comes to relieve us?' The speaker is left unrevealed for the planned four-week hiatus. T3 after the overnight watch remains an earlier pause if time runs short. Session 8 resumes in the court, then continues to the keep's interior, acoustic lure and Crown verification."
+                "{@b LEVEL AND SCOPE:} Six PCs at level 5; two battles, one flood challenge, multiple navigational and history interactions, a usable rest station, and a character-driven cliffhanger.",
+                "{@b MAP LIMIT:} The existing three-panel SVG is schematic and no matching P7 map art exists yet. This is a functioning textual reconstruction, not print-ready official-standard cartography.",
+                "{@b CANON LIMIT:} New P4 and P6 material was not reported played. It must not be cited as a discovery made by the original players."
               ]
             }
           ]
