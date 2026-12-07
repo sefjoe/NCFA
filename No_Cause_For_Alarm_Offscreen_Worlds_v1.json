@@ -92,32 +92,42 @@
           ]
         },
         {
-          "name": "Chapter 7: Cardon Weavehouse — Elowen’s Rescue",
+          "name": "Chapter 7: Cardon Weavehouse — Played Adventure and Keyed Location",
           "headers": [
-            "Session 6 — Played Record (November 15, 2026)",
-            "Session 6 — Opening Checkpoint (Historical)",
-            "Session 6 — Weavehouse One-Sheet (Original Prep)",
-            "Session 5 — Played Record (November 8, 2026)",
-            "Session 5 — Opening Recap (Original Prep)",
-            "Session 5 — At Ledger House",
-            "Drysa — Overnight Watch (Perception Results)",
-            "Detritus — Arrival",
-            "Brakkus and Aaron — Private Conversation",
-            "Jord — A Room and a Gift",
-            "Map: Ledger House (Approved DM Map)",
-            "Map: Bellweather Under Crown Administration (DM Reference)",
-            "Maps — 34×22 Battle Mat, Exterior Approaches Preserved",
-            "Rescue Flow — Original Session 5 Prep",
-            "Encounter Run Sheet — Initiative, Monsters and Security",
-            "Routes — Approaches, Escape and Original Patrols",
-            "Room Key — 12 Rooms / 34×22 Mat Including Exteriors",
-            "Workers and Guard Posts — Original Schedule",
-            "Access, Alarm, Doors and Security Response",
-            "Authority and Elowen",
-            "Jaroood — Appearance, Answers and Decisions",
-            "Room 19 — Confrontation and Elowen",
-            "Jaroood's Personal Cash Stash — 500 gp",
-            "Release, Escape and Investigation"
+            "How to Use this Retrospective Chapter",
+            "Session 5 — Played Infiltration (Authoritative)",
+            "Session 6 — Played Rescue and Escape (Authoritative)",
+            "Site Plan, Doors and 5-ft Grid",
+            "The Weavehouse — General Features and Key Personalities",
+            "W21 — Loading and Raw Goods (Site Key, Played Location)",
+            "W6 — Storage (Site Key, Played Location)",
+            "W15 — Production (Site Key, Played Location)",
+            "W11 — Captain's Office (Site Key, Played Location)",
+            "W4 — Packing (Site Key, Played Location)",
+            "W9 — Worker Dormitory A (Site Key, Played Location)",
+            "W10 — Worker Dormitory B (Site Key, Played Location)",
+            "W17 — Worker Dormitory C (Site Key, Played Location)",
+            "W18 — Worker Dormitory D (Site Key, Played Location)",
+            "W20 — Private Files (Site Key, Played Location)",
+            "W23 — Public Reception (Site Key, Played Location)",
+            "W19 — Jaroood's Suite (Site Key, Played Location)",
+            "DM Retrospective and Publishing Gaps",
+            "ARCHIVE — Session 6 — Opening Checkpoint (Historical)",
+            "ARCHIVE — Session 6 — Weavehouse One-Sheet (Original Prep)",
+            "ARCHIVE — Session 5 — Opening Recap (Original Prep)",
+            "ARCHIVE — Session 5 — At Ledger House",
+            "ARCHIVE — Drysa — Overnight Watch (Perception Results)",
+            "ARCHIVE — Detritus — Arrival",
+            "ARCHIVE — Brakkus and Aaron — Private Conversation",
+            "ARCHIVE — Jord — A Room and a Gift",
+            "ARCHIVE — Map: Ledger House (Approved DM Map)",
+            "ARCHIVE — Map: Bellweather Under Crown Administration (DM Reference)",
+            "ARCHIVE — Rescue Flow — Original Session 5 Prep",
+            "ARCHIVE — Encounter Run Sheet — Initiative, Monsters and Security",
+            "ARCHIVE — Routes — Approaches, Escape and Original Patrols",
+            "ARCHIVE — Workers and Guard Posts — Original Schedule",
+            "ARCHIVE — Access, Alarm, Doors and Security Response",
+            "ARCHIVE — Release, Escape and Investigation"
           ]
         },
         {
@@ -849,11 +859,39 @@
         },
         {
           "type": "section",
-          "name": "Chapter 7: Cardon Weavehouse — Elowen’s Rescue",
+          "name": "Chapter 7: Cardon Weavehouse — Played Adventure and Keyed Location",
           "entries": [
             {
               "type": "entries",
-              "name": "Session 6 — Played Record (November 15, 2026)",
+              "name": "How to Use this Retrospective Chapter",
+              "entries": [
+                "{@b STATUS:} Sessions 5 and 6 actually happened. This is an original-world adventure reconstruction and historical site key, not an instruction to reset defenses or replay the prepared plan.",
+                "{@b OBJECTIVE:} Free Elowen from Jaroood at the Crown Weavehouse. Tulcornix offered no gold reward. The party successfully returned Elowen, burned the files and left the Iron Covenant symbol as false evidence.",
+                "{@b HOW TO FIND CONTENT:} Read the two played records, then the 34×22 map and each W-numbered room. Original mission scripts and patrol plans remain accessible under ARCHIVED sections at the end."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Session 5 — Played Infiltration (Authoritative)",
+              "entries": [
+                "{@b STATUS: THIS ACTUALLY HAPPENED AT THE TABLE. Session 5's Weavehouse infiltration is IN PROGRESS, not resolved.} The historical Session 6 opening checkpoint above supersedes the site's original patrolling and noise-response routines; no alarm has reached the Captain or Jaroood.",
+                "{@b Ledger House / party formation:} Brakkus recommended the adventurers to Detritus as a capable group with a knack for finding interesting information. That endorsement is why Detritus joined them. His vision about his home's possible destruction is still his own background; no additional connection to the rescue has been established.",
+                "{@b Aaron and Brakkus:} They reached a narrow understanding: Brakkus will not reveal Aaron's nature as a dhampir to others. THAT WAS ALL. Do not extend the promise to protection, special investigative help, a commitment about Aaron's former master, or a confirmed divine explanation. Brakkus still serves Oghma and already knew Aaron was a dhampir.",
+                "{@b SHOP PURCHASES / ACQUISITIONS:} Tiny Mage: uneven wooden stilts → Jarrock; enormous brass key (unknown lock) → Pepper; 'CONGRATULATIONS, GREG!' sign → Pepper; ONE decorative ceramic frog → Arunem. Jord: locked wooden box (contents still unknown) → Pepper; Clockwork Amulet → Detritus. Pepper also received the crowbar removed from Jord's stock and the Tiny Mage's wedding cake topper depicting two ogres. These are actual transfers, not pending offers.",
+                "{@b HAT OF DISGUISE:} Jord's personal Hat of Disguise was acquired by the party and Jarrock has used it for the Weavehouse infiltration. Jarrock convincingly impersonated a member of the King's Guard to deliver Pepper as a supposed new indentured worker, and later appeared as the Hobgoblin Captain to dismiss the angry Bugbear. Do not treat Jord's gift as still pending.",
+                "{@b THE GUARD ARGUMENT:} Aaron used Minor Illusion to make the Bugbear hear the Hobgoblin guard insult him. The Hobgoblin genuinely had no idea why the Bugbear was furious and protested along the lines of 'What's your problem, man? What are you talking about?' The denial made the Bugbear even angrier. Before the confrontation became a fight, Jarrock appeared disguised as the Captain and sent the Bugbear home. The Bugbear was already eager to leave and stormed away in a huff; no social check was required. In the infiltration, Jarrock convinced TWO guards to go home in total; do not silently return them to their original posts.",
+                "{@b PRISONER RUSE / WINDOW BREAK-IN:} Jarrock's disguised King's Guard delivered Pepper to be treated as an indentured prisoner. The guard assigned to the prisoners would not leave that post, so another guard answered the door and dealt with the new prisoner. By coincidence, that second guard was the one who would otherwise have had a view of the window Aaron and invisible Detritus pried open and climbed through. The players did NOT deliberately coordinate this distraction; it succeeded because of the guards' established duties and lines of sight. The window was opened without alerting the Captain or Jaroood.",
+                "{@b PEPPER:} Pepper was locked in one of the worker rooms as part of the ruse. From inside, she used Fire Bolt to burn an ARM-SIZED opening through an exterior wall. A character cannot pass through the small opening as-is. The exact worker-room number has not been reported; do not assign one retrospectively. The breach exists in the game world, but it has not automatically raised the alarm.",
+                "{@b ARUNEM:} Arunem cooked a large quantity of steak and bluffed his way into the Weavehouse, claiming he had been instructed to bring the food. His entry succeeded and did not set off an alarm.",
+                "{@b AARON / DETRITUS:} Aaron and Detritus cracked open a window and climbed into the Weavehouse. Detritus was invisible during the infiltration. They made it inside without being noticed by the distracted guard. Any subsequent movement or end of the invisibility remains unresolved.",
+                "{@b CURRENT SECURITY / NPC STATE AT LAST REPORT:} TWO guards have been sent home by Jarrock; the Bugbear is one of them. The guard assigned to the prisoners maintained their post during Pepper's delivery; the other guard was occupied answering the door rather than watching the window. The Hobgoblin Captain is still UNAWARE in Room 11. Jaroood is still UNAWARE in Room 19 with Elowen, the disguised chair Mimic, the Gargoyle, and the Earth Elemental. No one has sounded the internal alarm. Do not reposition the Captain, Jaroood, or defenders or infer a discovered break-in without an in-world event.",
+                "{@b RESUME FROM HERE:} Everyone involved has entered or is confined within the Weavehouse, but their exact later square-by-square positions have not all been supplied. Pepper's hole is small and potentially discoverable. Guards and workers respond to what they actually see and hear; the two dismissed guards stay gone unless subsequent play changes that. Elowen has not been rescued at this checkpoint. No combat outcome or additional dialogue is assumed.",
+                "{@b TABLE EXPERIENCE / DM CONTINUITY:} The DM described this as the most fun they had ever had at a table. The guards' reactions were based on established motives, duties and sightlines, NOT on a desire to force the PCs' success. The disguised dismissal and accidental distraction worked because the in-world NPCs behaved consistently. Preserve this consequence-driven approach for future NCFA sessions."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Session 6 — Played Rescue and Escape (Authoritative)",
               "entries": [
                 "{@b Weavehouse clearance.} Resolving the Weavehouse took about three hours at the table. The party fought the Captain by himself first. His strong rolls dropped Jarrock. Pepper restored 7 HP, then the chair Mimic took all 7 in one attack and Jarrock went down again. Elowen gave Jarrock a healing potion. The party’s spellcasters used all their spell slots. The DM reduced the Earth Elemental’s and Gargoyle’s HP during the encounter; the revised totals were not reported.",
                 "{@b Records and misdirection.} The Weavehouse was empty by the end of the session. Pepper used Fire Bolt to burn the files. Jarrock and Aaron drew the Iron Covenant symbol on the wall in Jaroood’s office, intending to make the Crown blame the Covenant rather than the party.",
@@ -872,7 +910,181 @@
             },
             {
               "type": "entries",
-              "name": "Session 6 — Opening Checkpoint (Historical)",
+              "name": "Site Plan, Doors and 5-ft Grid",
+              "entries": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg"
+                      },
+                      "imageType": "map",
+                      "title": "CURRENT Cardon Weavehouse DM Map — 34×22 with 2-Square Exterior Strips",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 1570,
+                      "height": 1550
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "CURRENT Cardon Weavehouse Player Map — 34×22 with Exterior Strips",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 1570,
+                      "height": 1090
+                    }
+                  ]
+                },
+                "CURRENT TABLE MAPS (34×22 INCLUDING OUTDOORS): {@link 34×22 DM map with west and south outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg}; {@link 34×22 player map with outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg}; {@link room, door, and miniature coordinate guide|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/docs/Cardon_Weavehouse_34x22_Exterior_Preserved_Build.md}. The exterior strips are two squares wide on the west and south, inside the usable mat.",
+                "The playable mat measures 34×22 squares. Preserve exactly TWO outdoor columns west (x0–2) and TWO outdoor rows south (y20–22); the building uses x2–34, y0–20 (32×20). Each square is 5 feet. Use the current DM map to draw walls and door gaps.",
+                "CORRIDORS: western x8–11 is 3 squares; main hall y9–11 is 2; east service x23–25 is 2; south link x18–20 is 2. The Large Earth Elemental can use the east corridor and three-square suite doorway.",
+                "PHYSICAL BUILD: all 12 rooms are represented simultaneously. Draw the 16 labeled doorway gaps, two 3×1 production looms, Jaroood's 2×1 desk, 2×1 cot and short screen. Mimic #115 represents the upholstered chair at (26,15); no separate chair prop. On-mat green outdoor strips let minis approach and workers flee.",
+                "CURRENT BUILD REFERENCES: {@link 34×22 DM map WITH outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg}; {@link 34×22 player map WITH outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg}; {@link precise setup coordinates|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/docs/Cardon_Weavehouse_34x22_Exterior_Preserved_Build.md}. Older all-interior and larger-mat maps are legacy."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Weavehouse — General Features and Key Personalities",
+              "entries": [
+                "Cardon Weavehouse belongs to the Crown. Perrin Cardon departed with the former Council. Jaroood has complete operational authority over the workers, production, discipline, fees and release orders.",
+                "Jaroood is a 243-year-old high elf who arrived with Prince Reginald. He profits from the forced labor system through 10% of new debt assessed beyond each worker's original principal. His priority is wealth and his standing with the Crown.",
+                "Elowen, Kaleb's widow, serves Jaroood and wants freedom. She already knows Pepper killed Kaleb; she can recognize Pepper as Kaleb's killer if his killer's identity becomes clear. The party heard 150 gp principal + 200 gp administrative charges + 50 gp per billed day; Jaroood's current ledger shows four billed days (550 gp total), not yet disclosed to the party. Pepper offered money, with no payment confirmed.",
+                "REWARD: None. Tulcornix offers no payment for rescuing Elowen. The party is helping her for free; no quest payment has been promised. Elowen's alleged 550 gp debt is a separate Weavehouse accounting claim.",
+                "{@b SESSION 6 BEHAVIOR — LOCKED:} Jaroood is in his suite (Room 19) with Elowen and the Earth Elemental, Gargoyle and disguised chair Mimic. He has no knowledge of the infiltration and is determined to keep his personal protection beside him. Regardless of how much commotion occurs elsewhere, he does NOT send his guards out to investigate. He can act if directly confronted, but does not abandon his protection to chase noises.",
+                "{@b First description (read or paraphrase).} A slender high elf in a perfectly fitted burgundy coat stands behind a desk. His silver-blond hair is combed straight back from a narrow face; pale-gold eyes pass over you with brisk calculation. A heavy gold signet of the Crown sits on one long finger. He speaks in a refined, slightly nasal voice that makes even an insult sound like a courtesy.",
+                "{@b Voice and gestures.} Perform a younger and more vigorous Mr. Burns: nasal, soft, precise, delighted by profit, and condescending without shouting. He steeples his fingers when pleased, checks the edge of a ledger before replying, glances at a pocket watch when someone wastes time, and uses {@spell Prestidigitation|XPHB} to clean dust from his clothes after inspections. When royal authority is credible, he straightens and becomes swiftly deferential.",
+                "{@b Belief and motivation:} He regards indentured slavery as justified debt collection and workers as sources of profit. He wants wealth, security and continuing royal favor. He fears the Crown's displeasure.",
+                "{@b Authority:} Jaroood controls operations, assessments, custody and discharge signatures at the Crown-owned Weavehouse. He can sign Elowen's release himself; authentic royal orders outrank him.",
+                "{@b Elowen's account:} Four billed days: 150 gp principal + 200 gp administrative fees + 200 gp board = {@b 550 gp}. Jaroood's authorized commission on the added charges: {@b 40 gp}. Every additional billed day adds 50 gp to the balance and 5 gp to his commission.",
+                "{@b Routine:} Morning work orders and inspections; afternoon petitions and fees; evening accounting in Room 19, his private residential suite. Elowen serves and sleeps behind a screen in Room 19. Jaroood's private files are in Room 20; the labor ledger is held with the clerical records by Room 11.",
+                "{@b Possessions:} Crown signet ring, gold watch, personal commission ledger, a small brass key for his personal cashbox, and master key for all four sleeping rooms (9, 10, 17, 18).",
+                "{@b Knows:} Names and debt accounts of workers, internal security, authorized Crown procedures. He has no knowledge of Tulcornix having approached the PCs or of their covert plan.",
+                "{@b Talk and bargain:} He quotes the account on the day of inquiry. Full payment or a valid order can produce a signed release. Deception about royal credentials: suggested DC 15 Charisma (Deception) when a check is warranted, with circumstances affecting difficulty. His commission is legal, not incriminating leverage.",
+                "{@b Under attack:} AC 15, 9 HP. Jaroood can pull the bell in Room 19, command the Gargoyle and Earth Elemental in Primordial (Terran), use {@spell Misty Step|XPHB} once per Long Rest, negotiate, surrender or run. See {@creature Jaroood|NCFAP}.",
+                "{@b Suggested lines.} 'Slavery? No, no. A structured opportunity to settle one's obligations.' / 'You cannot expect accommodations to pay for themselves.' / 'How gratifying. Another account adjusted upward.' / 'His Highness has ordered it? Naturally, that changes everything.'"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W21 — Loading and Raw Goods (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 21. Loading and raw goods: (2,0)–(8,5), 6×5. Exterior west D1; inner door D10 to corridor. Daytime deliveries."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W6 — Storage (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 6. Storage and supplies: (2,5)–(8,9), 6×4."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W15 — Production (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 15. Production and weaving: (11,0)–(23,9), 12×9. Daytime Earth Elemental; two drawn looms."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W11 — Captain's Office (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 11. Captain's office and records: (25,0)–(34,4), 9×4. Brass bell, captain, ledger and spare keys.",
+                "{@b PLAYED RESULT:} The Captain was fought first and Jarrock fell. The original unaware-Captain checkpoint is no longer a live instruction."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W4 — Packing (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 4. Finishing and packing: (25,4)–(34,9), 9×5."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W9 — Worker Dormitory A (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 9. Worker dormitory A: (2,11)–(8,15), 6×4, four workers locked after headcount.",
+                "{@b NIGHTTIME USE:} These rooms held groups of locked indentured workers. The party's release and escape routes supersede original patrolling prep."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W10 — Worker Dormitory B (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 10. Worker dormitory B: (2,15)–(8,20), 6×5, four workers locked after headcount.",
+                "{@b NIGHTTIME USE:} These rooms held groups of locked indentured workers. The party's release and escape routes supersede original patrolling prep."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W17 — Worker Dormitory C (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 17. Worker dormitory C: (11,11)–(18,15), 7×4, five workers locked after headcount.",
+                "{@b NIGHTTIME USE:} These rooms held groups of locked indentured workers. The party's release and escape routes supersede original patrolling prep."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W18 — Worker Dormitory D (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 18. Worker dormitory D: (11,15)–(18,20), 7×5, four workers locked after headcount.",
+                "{@b NIGHTTIME USE:} These rooms held groups of locked indentured workers. The party's release and escape routes supersede original patrolling prep."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W20 — Private Files (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 20. Private files: (20,11)–(25,15), 5×4, release forms and records."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W23 — Public Reception (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 23. Public reception: (20,15)–(25,20), 5×5, south exterior D2."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "W19 — Jaroood's Suite (Site Key, Played Location)",
+              "entries": [
+                "{@b LOCATION:} 19. Jaroood's private suite: (25,11)–(34,20), 9×9, 15-foot ceiling. Jaroood and Elowen; Gargoyle, upholstered CHAIR Mimic and nighttime Earth Elemental. Real 500-gp cashbox hidden in Jaroood's desk. Northern suite entry D3: y11/x28–31 (3 squares).",
+                "{@b SESSION 6:} Jaroood remains unaware in this room with Elowen and the three defenders, who remain with him even if loud noise comes from elsewhere. Importantly, the PLAYERS DO NOT KNOW Elowen is here. Do not reveal her location until it is established through their actions in play.",
+                "{@b Scene:} Jaroood is working at his desk with Elowen attending to papers. The 9×9-square suite has a 15-foot ceiling and a THREE-square-wide north entrance. A screened cot stands nearby. His real cashbox is hidden inside the desk; the ornate upholstered chair at (26,15) is the Mimic, NOT the cashbox. The Gargoyle looks like stone decoration, the Mimic like an elegant upholstered chair, and the Earth Elemental is present after hours.",
+                "{@b Elowen:} She seeks cover or a way out if fighting starts. She knows Kaleb is dead AND knows that Pepper killed him. If Pepper's identity is made clear, Elowen knows who she is dealing with. She wants to escape, but may confront Pepper about Kaleb when it is safe; the relationship is unresolved. Opening line: 'Who are you? What are you doing here?'",
+                "{@b Combatants:} Jaroood 9 HP, Earth Elemental 147, Gargoyle 67, Mimic 58. The labor guards begin at their ordinary posts and respond to any alarm or evidence they receive.",
+                "{@b Defenders:} Jaroood can pull the bell or command his defenders in Terran. The Earth Elemental reacts to a command or an attack it perceives; Gargoyle to threats/orders; Mimic to nearby prey/violence.",
+                "LOCATION: Exactly 500 gp in gold coins, kept on-site by Jaroood as personal accumulated wealth. It is NOT compensation offered by Tulcornix, Elowen's balance, or a mandatory quest reward. It belongs to Jaroood, not an automatic payout for rescuing Elowen.",
+                "PLACEMENT: The 500 gp is in a small locked iron cashbox behind a false back in the existing writing desk in ROOM 19 (Jaroood's suite). Use the desk already drawn on the approved map; do not add terrain. The elegant upholstered chair at (26,15) remains the MIMIC; it is not a container and does not hold this money.",
+                "DISCOVERY: A player deliberately searching the desk can notice the misaligned rear panel with DC 13 Intelligence (Investigation). A careful description such as removing drawers or examining the back of the desk reveals it without a roll. Merely walking past or glancing at the desk does not reveal the compartment. Jaroood's personal commission ledger records a 500 gp private cash reserve, providing another lead if examined.",
+                "OPENING: Jaroood carries the small brass key; if acquired, the cashbox opens without a check. Without it, DC 15 Dexterity (Thieves' Tools) opens the lock. Characters may also force or damage the box in an ordinary, noisy way rather than being locked out of the treasure. No new monster, magic trap, or alarm is attached to this cashbox.",
+                "CONTENTS AND CONSEQUENCES: 500 gp in coins, approximately 10 lb. Taking it is optional and does not change whether Elowen is rescued; missing money can become evidence in a subsequent Crown investigation if discovered. The cashbox stays in the desk unless an NPC or PC moves it in play."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM Retrospective and Publishing Gaps",
+              "entries": [
+                "{@b WHAT WORKED:} Detailed NPC duties and motivations supported actual player improvisation: false King’s Guard, unexpected guard insult, a disguised Captain dismissing guards, Arunum’s steak story and an invisible window entry.",
+                "{@b WHAT REMAINS HISTORICAL:} The original planned enemy readiness, guard patrols, roster squares and initial Jaroood suite state cannot be treated as current after the rescue.",
+                "{@b TO REACH PUBLISHED STANDARD:} Rebuild the inherited technical SVG as fully illustrated matching DM/player maps, add consistent player-facing descriptions for all 12 keyed rooms, and cross-check the specific played route rather than inferring missing details."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "ARCHIVE — Session 6 — Opening Checkpoint (Historical)",
               "entries": [
                 "Historical snapshot of the state before Session 6. The played record above supersedes it for current continuity.",
                 "{@b PLAY RESUMES INSIDE CARDON WEAVEHOUSE:} The infiltration remains unresolved. Neither the Captain nor Jaroood knows that intruders are inside. Do not replay the first infiltration or reset dismissed guards.",
@@ -889,7 +1101,7 @@
             },
             {
               "type": "entries",
-              "name": "Session 6 — Weavehouse One-Sheet (Original Prep)",
+              "name": "ARCHIVE — Session 6 — Weavehouse One-Sheet (Original Prep)",
               "entries": [
                 "Original encounter reference kept for the maps, encounter data, and play history. The played record above supersedes it for current continuity.",
                 "{@b Checkpoint.} Pepper and the 17 dormitory workers are still locked up. Elowen is in Room 19 and the party does not know it. Pepper’s arm-sized exterior hole is not passable. Confirm PC squares, Pepper’s room and any active disguise/invisibility from the table’s memory before placing tokens. No patrols. Captain alone and unaware in Room 11. Jaroood unaware in Room 19, with all three defenders. They do not investigate noise elsewhere.",
@@ -947,26 +1159,7 @@
             },
             {
               "type": "entries",
-              "name": "Session 5 — Played Record (November 8, 2026)",
-              "entries": [
-                "{@b STATUS: THIS ACTUALLY HAPPENED AT THE TABLE. Session 5's Weavehouse infiltration is IN PROGRESS, not resolved.} The historical Session 6 opening checkpoint above supersedes the site's original patrolling and noise-response routines; no alarm has reached the Captain or Jaroood.",
-                "{@b Ledger House / party formation:} Brakkus recommended the adventurers to Detritus as a capable group with a knack for finding interesting information. That endorsement is why Detritus joined them. His vision about his home's possible destruction is still his own background; no additional connection to the rescue has been established.",
-                "{@b Aaron and Brakkus:} They reached a narrow understanding: Brakkus will not reveal Aaron's nature as a dhampir to others. THAT WAS ALL. Do not extend the promise to protection, special investigative help, a commitment about Aaron's former master, or a confirmed divine explanation. Brakkus still serves Oghma and already knew Aaron was a dhampir.",
-                "{@b SHOP PURCHASES / ACQUISITIONS:} Tiny Mage: uneven wooden stilts → Jarrock; enormous brass key (unknown lock) → Pepper; 'CONGRATULATIONS, GREG!' sign → Pepper; ONE decorative ceramic frog → Arunem. Jord: locked wooden box (contents still unknown) → Pepper; Clockwork Amulet → Detritus. Pepper also received the crowbar removed from Jord's stock and the Tiny Mage's wedding cake topper depicting two ogres. These are actual transfers, not pending offers.",
-                "{@b HAT OF DISGUISE:} Jord's personal Hat of Disguise was acquired by the party and Jarrock has used it for the Weavehouse infiltration. Jarrock convincingly impersonated a member of the King's Guard to deliver Pepper as a supposed new indentured worker, and later appeared as the Hobgoblin Captain to dismiss the angry Bugbear. Do not treat Jord's gift as still pending.",
-                "{@b THE GUARD ARGUMENT:} Aaron used Minor Illusion to make the Bugbear hear the Hobgoblin guard insult him. The Hobgoblin genuinely had no idea why the Bugbear was furious and protested along the lines of 'What's your problem, man? What are you talking about?' The denial made the Bugbear even angrier. Before the confrontation became a fight, Jarrock appeared disguised as the Captain and sent the Bugbear home. The Bugbear was already eager to leave and stormed away in a huff; no social check was required. In the infiltration, Jarrock convinced TWO guards to go home in total; do not silently return them to their original posts.",
-                "{@b PRISONER RUSE / WINDOW BREAK-IN:} Jarrock's disguised King's Guard delivered Pepper to be treated as an indentured prisoner. The guard assigned to the prisoners would not leave that post, so another guard answered the door and dealt with the new prisoner. By coincidence, that second guard was the one who would otherwise have had a view of the window Aaron and invisible Detritus pried open and climbed through. The players did NOT deliberately coordinate this distraction; it succeeded because of the guards' established duties and lines of sight. The window was opened without alerting the Captain or Jaroood.",
-                "{@b PEPPER:} Pepper was locked in one of the worker rooms as part of the ruse. From inside, she used Fire Bolt to burn an ARM-SIZED opening through an exterior wall. A character cannot pass through the small opening as-is. The exact worker-room number has not been reported; do not assign one retrospectively. The breach exists in the game world, but it has not automatically raised the alarm.",
-                "{@b ARUNEM:} Arunem cooked a large quantity of steak and bluffed his way into the Weavehouse, claiming he had been instructed to bring the food. His entry succeeded and did not set off an alarm.",
-                "{@b AARON / DETRITUS:} Aaron and Detritus cracked open a window and climbed into the Weavehouse. Detritus was invisible during the infiltration. They made it inside without being noticed by the distracted guard. Any subsequent movement or end of the invisibility remains unresolved.",
-                "{@b CURRENT SECURITY / NPC STATE AT LAST REPORT:} TWO guards have been sent home by Jarrock; the Bugbear is one of them. The guard assigned to the prisoners maintained their post during Pepper's delivery; the other guard was occupied answering the door rather than watching the window. The Hobgoblin Captain is still UNAWARE in Room 11. Jaroood is still UNAWARE in Room 19 with Elowen, the disguised chair Mimic, the Gargoyle, and the Earth Elemental. No one has sounded the internal alarm. Do not reposition the Captain, Jaroood, or defenders or infer a discovered break-in without an in-world event.",
-                "{@b RESUME FROM HERE:} Everyone involved has entered or is confined within the Weavehouse, but their exact later square-by-square positions have not all been supplied. Pepper's hole is small and potentially discoverable. Guards and workers respond to what they actually see and hear; the two dismissed guards stay gone unless subsequent play changes that. Elowen has not been rescued at this checkpoint. No combat outcome or additional dialogue is assumed.",
-                "{@b TABLE EXPERIENCE / DM CONTINUITY:} The DM described this as the most fun they had ever had at a table. The guards' reactions were based on established motives, duties and sightlines, NOT on a desire to force the PCs' success. The disguised dismissal and accidental distraction worked because the in-world NPCs behaved consistently. Preserve this consequence-driven approach for future NCFA sessions."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Session 5 — Opening Recap (Original Prep)",
+              "name": "ARCHIVE — Session 5 — Opening Recap (Original Prep)",
               "entries": [
                 "{@b Read aloud before the opening scene. Temporary section: remove after Session 5 is played.}",
                 "Our story began during a terrible storm.",
@@ -1009,7 +1202,7 @@
             },
             {
               "type": "entries",
-              "name": "Session 5 — At Ledger House",
+              "name": "ARCHIVE — Session 5 — At Ledger House",
               "entries": [
                 "Morning at Ledger House: breakfast is underway, Brakkus tends the bar, and Drysa returns from watching the Weavehouse. The party is preparing to rescue Elowen without any promised reward from Tulcornix. This is a favor they have chosen to undertake.",
                 "At the inn: Drysa reports, Detritus arrives seeking information, Jord comes looking for lodging after the Crown requisitioned his hotel, and Brakkus invites Aaron for a private talk. Common room and porch for arrivals; rear courtyard for the private conversation.",
@@ -1018,7 +1211,7 @@
             },
             {
               "type": "entries",
-              "name": "Drysa — Overnight Watch (Perception Results)",
+              "name": "ARCHIVE — Drysa — Overnight Watch (Perception Results)",
               "entries": [
                 "{@b Drysa:} Austen rolls d20 + 5, Wisdom (Perception). Passive Perception 15; Stealth +4; Darkvision 60 ft.; Blindsight 10 ft. Base report plus each achieved tier.",
                 "{@b Any total:} 'Drysa observed the southern public entrance and the western loading entrance used for deliveries. The building became quieter after business hours. Most production lights went dark, but a light remained in the southern part of the building late into the night. Neither entrance had a guard permanently stationed outside during the periods she watched.'",
@@ -1030,7 +1223,7 @@
             },
             {
               "type": "entries",
-              "name": "Detritus — Arrival",
+              "name": "ARCHIVE — Detritus — Arrival",
               "entries": [
                 "{@b PLAYED:} Detritus (Elena), a male Rock Gnome Wizard 4, joined the party because Brakkus described the adventurers as capable and as people with a knack for finding interesting information. Brakkus made the recommendation; Detritus chose to accompany them.",
                 "Detritus's vision of his home's danger remains part of his background. His home's location, exact vision, cause, timing, and any direct link to NCFA's main plot are unestablished.",
@@ -1039,7 +1232,7 @@
             },
             {
               "type": "entries",
-              "name": "Brakkus and Aaron — Private Conversation",
+              "name": "ARCHIVE — Brakkus and Aaron — Private Conversation",
               "entries": [
                 "{@b PLAYED:} Aaron and Brakkus reached a limited understanding: Brakkus agreed not to reveal to others what kind of creature Aaron is (dhampir). This was the entire agreement. Brakkus already knew Aaron was a dhampir.",
                 "{@b No further commitments established:} No specific promise of protection, assistance, investigation, or intervention on Aaron's behalf was made. Brakkus follows Oghma, but whether Oghma influenced Aaron's arrival is speculative, not a resolved plot fact.",
@@ -1048,7 +1241,7 @@
             },
             {
               "type": "entries",
-              "name": "Jord — A Room and a Gift",
+              "name": "ARCHIVE — Jord — A Room and a Gift",
               "entries": [
                 "Jord, the 86-year-old gnome trader with sandy hair, spectacles and an overstuffed patched coat, arrives at Ledger House carrying his luggage. The Royal Guard has requisitioned his hotel for barracks. He asks Brakkus for a room. He recognizes the adventurers who recovered his stolen horse and strongbox.",
                 "{@b Gift:} Jord offers his personal {@item Hat of Disguise|XDMG} to the party permanently. 'You saved my horse and my strongbox. Reckon you can get better use out of this than I have. Here, take it.'",
@@ -1059,7 +1252,7 @@
             },
             {
               "type": "entries",
-              "name": "Map: Ledger House (Approved DM Map)",
+              "name": "ARCHIVE — Map: Ledger House (Approved DM Map)",
               "entries": [
                 {
                   "type": "gallery",
@@ -1081,7 +1274,7 @@
             },
             {
               "type": "entries",
-              "name": "Map: Bellweather Under Crown Administration (DM Reference)",
+              "name": "ARCHIVE — Map: Bellweather Under Crown Administration (DM Reference)",
               "entries": [
                 {
                   "type": "gallery",
@@ -1103,47 +1296,7 @@
             },
             {
               "type": "entries",
-              "name": "Maps — 34×22 Battle Mat, Exterior Approaches Preserved",
-              "entries": [
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg"
-                      },
-                      "imageType": "map",
-                      "title": "CURRENT Cardon Weavehouse DM Map — 34×22 with 2-Square Exterior Strips",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 1570,
-                      "height": 1550
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "CURRENT Cardon Weavehouse Player Map — 34×22 with Exterior Strips",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 1570,
-                      "height": 1090
-                    }
-                  ]
-                },
-                "CURRENT TABLE MAPS (34×22 INCLUDING OUTDOORS): {@link 34×22 DM map with west and south outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg}; {@link 34×22 player map with outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg}; {@link room, door, and miniature coordinate guide|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/docs/Cardon_Weavehouse_34x22_Exterior_Preserved_Build.md}. The exterior strips are two squares wide on the west and south, inside the usable mat."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Rescue Flow — Original Session 5 Prep",
+              "name": "ARCHIVE — Rescue Flow — Original Session 5 Prep",
               "entries": [
                 "SESSION 6 OVERRIDE: See Session 6 — Opening Checkpoint (Historical) above. All prisoners including Pepper remain locked up; there are NO patrols, the Captain sits alone in Room 11, and Jaroood stays in Room 19 with Elowen and his personal defenders. The party does not know Elowen's location. Prepared flow below describes original options and layout, not a reset of the played events.",
                 "START AT LEDGER HOUSE (opening sections above): give the Session 5 recap, Drysa's exterior watch report, Detritus's arrival, Jord's gift of the Hat of Disguise, and Brakkus's private invitation to Aaron when natural. These are available scenes, not mandatory gates; let the party choose the time and method of the rescue.",
@@ -1158,7 +1311,7 @@
             },
             {
               "type": "entries",
-              "name": "Encounter Run Sheet — Initiative, Monsters and Security",
+              "name": "ARCHIVE — Encounter Run Sheet — Initiative, Monsters and Security",
               "entries": [
                 "SESSION 6 OVERRIDE: NO guards are patrolling. The two dismissed guards remain absent. The Hobgoblin Captain is alone and unaware in Room 11. Jaroood and Elowen are in Room 19 with the Earth Elemental, Gargoyle and disguised chair Mimic; they do NOT leave Jaroood to investigate noise elsewhere. The original patrol statistics and start positions below are historical preparation, not the current situation.",
                 "BUILD GEOMETRY: the 34×22 usable mat includes TWO-SQUARE (10-ft) outdoor strips on the WEST x0–2 and SOUTH y20–22, both ON THE MAT. The 32×20-square building is x2–34/y0–20. All 12 rooms, the 3-square-wide suite entry, 2-square corridors, and 2×2 Earth Elemental footprint are preserved. ROOM 19: Jaroood, Elemental, Gargoyle, Mimic (281 total HP, 2,725 XP). The Captain, Warrior and Bugbear are at separate posts.",
@@ -1254,7 +1407,7 @@
             },
             {
               "type": "entries",
-              "name": "Routes — Approaches, Escape and Original Patrols",
+              "name": "ARCHIVE — Routes — Approaches, Escape and Original Patrols",
               "entries": [
                 "WEST EXTERIOR: the two usable outdoor columns are x0–2, y0–22. Loading exit D1 at x2/y2–4 opens from this strip into Room 21 (x2–8/y0–5), whose inner doorway D10 at x8/y2–4 leads into west corridor x8–11.",
                 "SOUTH EXTERIOR: the two usable outdoor rows are y20–22, x0–34. South public entrance D2 at y20/x21–23 opens into reception Room 23 (x20–25/y15–20). Its west door D14 at x20/y17–19 reaches the southern link x18–20 and central hall y9–11.",
@@ -1267,29 +1420,7 @@
             },
             {
               "type": "entries",
-              "name": "Room Key — 12 Rooms / 34×22 Mat Including Exteriors",
-              "entries": [
-                "The playable mat measures 34×22 squares. Preserve exactly TWO outdoor columns west (x0–2) and TWO outdoor rows south (y20–22); the building uses x2–34, y0–20 (32×20). Each square is 5 feet. Use the current DM map to draw walls and door gaps.",
-                "21. Loading and raw goods: (2,0)–(8,5), 6×5. Exterior west D1; inner door D10 to corridor. Daytime deliveries.",
-                "6. Storage and supplies: (2,5)–(8,9), 6×4.",
-                "15. Production and weaving: (11,0)–(23,9), 12×9. Daytime Earth Elemental; two drawn looms.",
-                "11. Captain's office and records: (25,0)–(34,4), 9×4. Brass bell, captain, ledger and spare keys.",
-                "4. Finishing and packing: (25,4)–(34,9), 9×5.",
-                "9. Worker dormitory A: (2,11)–(8,15), 6×4, four workers locked after headcount.",
-                "10. Worker dormitory B: (2,15)–(8,20), 6×5, four workers locked after headcount.",
-                "17. Worker dormitory C: (11,11)–(18,15), 7×4, five workers locked after headcount.",
-                "18. Worker dormitory D: (11,15)–(18,20), 7×5, four workers locked after headcount.",
-                "20. Private files: (20,11)–(25,15), 5×4, release forms and records.",
-                "23. Public reception: (20,15)–(25,20), 5×5, south exterior D2.",
-                "19. Jaroood's private suite: (25,11)–(34,20), 9×9, 15-foot ceiling. Jaroood and Elowen; Gargoyle, upholstered CHAIR Mimic and nighttime Earth Elemental. Real 500-gp cashbox hidden in Jaroood's desk. Northern suite entry D3: y11/x28–31 (3 squares).",
-                "CORRIDORS: western x8–11 is 3 squares; main hall y9–11 is 2; east service x23–25 is 2; south link x18–20 is 2. The Large Earth Elemental can use the east corridor and three-square suite doorway.",
-                "PHYSICAL BUILD: all 12 rooms are represented simultaneously. Draw the 16 labeled doorway gaps, two 3×1 production looms, Jaroood's 2×1 desk, 2×1 cot and short screen. Mimic #115 represents the upholstered chair at (26,15); no separate chair prop. On-mat green outdoor strips let minis approach and workers flee.",
-                "CURRENT BUILD REFERENCES: {@link 34×22 DM map WITH outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/cardon_weavehouse_34x22_EXTERIOR_RESTORED_DM.svg}; {@link 34×22 player map WITH outdoor strips|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/cardon_weavehouse_34x22_EXTERIOR_RESTORED_PLAYER.svg}; {@link precise setup coordinates|https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/docs/Cardon_Weavehouse_34x22_Exterior_Preserved_Build.md}. Older all-interior and larger-mat maps are legacy."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Workers and Guard Posts — Original Schedule",
+              "name": "ARCHIVE — Workers and Guard Posts — Original Schedule",
               "entries": [
                 "CURRENT SESSION STATE SUPERSEDES ROUTINES BELOW: ALL prisoners including Pepper remain locked up. No patrols are operating. Two guards (including the Bugbear) were dismissed and remain gone. The Captain is alone in Room 11. Jaroood retains his three personal defenders in Room 19 regardless of outside noise. The routine descriptions below were the original deployment before the infiltration.",
                 "18 indentured workers in total: Room 9: four; Room 10: four; Room 17: five; Room 18: four; Elowen in Room 19. The dormitories are locked after evening headcount.",
@@ -1302,7 +1433,7 @@
             },
             {
               "type": "entries",
-              "name": "Access, Alarm, Doors and Security Response",
+              "name": "ARCHIVE — Access, Alarm, Doors and Security Response",
               "entries": [
                 "{@b LOCKED CURRENT ALARM STATE:} Players have noticed the alarm but have NOT disabled it. It is still operational. Jaroood, in Room 19, is the ONLY remaining individual who can activate it, via the pull cord connected to the bell in Room 11. No other NPC is to be treated as able to trigger it at this checkpoint. The alarm does not ring from ordinary noise on its own.",
                 "SESSION 6 SECURITY OVERRIDE: NO patrols. The Captain is alone and unaware in Room 11; Jaroood is unaware in Room 19 and keeps his personal defenders with him. Making noise elsewhere does not cause the Elemental, Gargoyle or Mimic to leave Jaroood and does not automatically send a roaming guard. An actual in-world signal, witness or encounter may still produce consequences.",
@@ -1317,57 +1448,7 @@
             },
             {
               "type": "entries",
-              "name": "Authority and Elowen",
-              "entries": [
-                "Cardon Weavehouse belongs to the Crown. Perrin Cardon departed with the former Council. Jaroood has complete operational authority over the workers, production, discipline, fees and release orders.",
-                "Jaroood is a 243-year-old high elf who arrived with Prince Reginald. He profits from the forced labor system through 10% of new debt assessed beyond each worker's original principal. His priority is wealth and his standing with the Crown.",
-                "Elowen, Kaleb's widow, serves Jaroood and wants freedom. She already knows Pepper killed Kaleb; she can recognize Pepper as Kaleb's killer if his killer's identity becomes clear. The party heard 150 gp principal + 200 gp administrative charges + 50 gp per billed day; Jaroood's current ledger shows four billed days (550 gp total), not yet disclosed to the party. Pepper offered money, with no payment confirmed.",
-                "REWARD: None. Tulcornix offers no payment for rescuing Elowen. The party is helping her for free; no quest payment has been promised. Elowen's alleged 550 gp debt is a separate Weavehouse accounting claim."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Jaroood — Appearance, Answers and Decisions",
-              "entries": [
-                "{@b SESSION 6 BEHAVIOR — LOCKED:} Jaroood is in his suite (Room 19) with Elowen and the Earth Elemental, Gargoyle and disguised chair Mimic. He has no knowledge of the infiltration and is determined to keep his personal protection beside him. Regardless of how much commotion occurs elsewhere, he does NOT send his guards out to investigate. He can act if directly confronted, but does not abandon his protection to chase noises.",
-                "{@b First description (read or paraphrase).} A slender high elf in a perfectly fitted burgundy coat stands behind a desk. His silver-blond hair is combed straight back from a narrow face; pale-gold eyes pass over you with brisk calculation. A heavy gold signet of the Crown sits on one long finger. He speaks in a refined, slightly nasal voice that makes even an insult sound like a courtesy.",
-                "{@b Voice and gestures.} Perform a younger and more vigorous Mr. Burns: nasal, soft, precise, delighted by profit, and condescending without shouting. He steeples his fingers when pleased, checks the edge of a ledger before replying, glances at a pocket watch when someone wastes time, and uses {@spell Prestidigitation|XPHB} to clean dust from his clothes after inspections. When royal authority is credible, he straightens and becomes swiftly deferential.",
-                "{@b Belief and motivation:} He regards indentured slavery as justified debt collection and workers as sources of profit. He wants wealth, security and continuing royal favor. He fears the Crown's displeasure.",
-                "{@b Authority:} Jaroood controls operations, assessments, custody and discharge signatures at the Crown-owned Weavehouse. He can sign Elowen's release himself; authentic royal orders outrank him.",
-                "{@b Elowen's account:} Four billed days: 150 gp principal + 200 gp administrative fees + 200 gp board = {@b 550 gp}. Jaroood's authorized commission on the added charges: {@b 40 gp}. Every additional billed day adds 50 gp to the balance and 5 gp to his commission.",
-                "{@b Routine:} Morning work orders and inspections; afternoon petitions and fees; evening accounting in Room 19, his private residential suite. Elowen serves and sleeps behind a screen in Room 19. Jaroood's private files are in Room 20; the labor ledger is held with the clerical records by Room 11.",
-                "{@b Possessions:} Crown signet ring, gold watch, personal commission ledger, a small brass key for his personal cashbox, and master key for all four sleeping rooms (9, 10, 17, 18).",
-                "{@b Knows:} Names and debt accounts of workers, internal security, authorized Crown procedures. He has no knowledge of Tulcornix having approached the PCs or of their covert plan.",
-                "{@b Talk and bargain:} He quotes the account on the day of inquiry. Full payment or a valid order can produce a signed release. Deception about royal credentials: suggested DC 15 Charisma (Deception) when a check is warranted, with circumstances affecting difficulty. His commission is legal, not incriminating leverage.",
-                "{@b Under attack:} AC 15, 9 HP. Jaroood can pull the bell in Room 19, command the Gargoyle and Earth Elemental in Primordial (Terran), use {@spell Misty Step|XPHB} once per Long Rest, negotiate, surrender or run. See {@creature Jaroood|NCFAP}.",
-                "{@b Suggested lines.} 'Slavery? No, no. A structured opportunity to settle one's obligations.' / 'You cannot expect accommodations to pay for themselves.' / 'How gratifying. Another account adjusted upward.' / 'His Highness has ordered it? Naturally, that changes everything.'"
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Room 19 — Confrontation and Elowen",
-              "entries": [
-                "{@b SESSION 6:} Jaroood remains unaware in this room with Elowen and the three defenders, who remain with him even if loud noise comes from elsewhere. Importantly, the PLAYERS DO NOT KNOW Elowen is here. Do not reveal her location until it is established through their actions in play.",
-                "{@b Scene:} Jaroood is working at his desk with Elowen attending to papers. The 9×9-square suite has a 15-foot ceiling and a THREE-square-wide north entrance. A screened cot stands nearby. His real cashbox is hidden inside the desk; the ornate upholstered chair at (26,15) is the Mimic, NOT the cashbox. The Gargoyle looks like stone decoration, the Mimic like an elegant upholstered chair, and the Earth Elemental is present after hours.",
-                "{@b Elowen:} She seeks cover or a way out if fighting starts. She knows Kaleb is dead AND knows that Pepper killed him. If Pepper's identity is made clear, Elowen knows who she is dealing with. She wants to escape, but may confront Pepper about Kaleb when it is safe; the relationship is unresolved. Opening line: 'Who are you? What are you doing here?'",
-                "{@b Combatants:} Jaroood 9 HP, Earth Elemental 147, Gargoyle 67, Mimic 58. The labor guards begin at their ordinary posts and respond to any alarm or evidence they receive.",
-                "{@b Defenders:} Jaroood can pull the bell or command his defenders in Terran. The Earth Elemental reacts to a command or an attack it perceives; Gargoyle to threats/orders; Mimic to nearby prey/violence."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Jaroood's Personal Cash Stash — 500 gp",
-              "entries": [
-                "LOCATION: Exactly 500 gp in gold coins, kept on-site by Jaroood as personal accumulated wealth. It is NOT compensation offered by Tulcornix, Elowen's balance, or a mandatory quest reward. It belongs to Jaroood, not an automatic payout for rescuing Elowen.",
-                "PLACEMENT: The 500 gp is in a small locked iron cashbox behind a false back in the existing writing desk in ROOM 19 (Jaroood's suite). Use the desk already drawn on the approved map; do not add terrain. The elegant upholstered chair at (26,15) remains the MIMIC; it is not a container and does not hold this money.",
-                "DISCOVERY: A player deliberately searching the desk can notice the misaligned rear panel with DC 13 Intelligence (Investigation). A careful description such as removing drawers or examining the back of the desk reveals it without a roll. Merely walking past or glancing at the desk does not reveal the compartment. Jaroood's personal commission ledger records a 500 gp private cash reserve, providing another lead if examined.",
-                "OPENING: Jaroood carries the small brass key; if acquired, the cashbox opens without a check. Without it, DC 15 Dexterity (Thieves' Tools) opens the lock. Characters may also force or damage the box in an ordinary, noisy way rather than being locked out of the treasure. No new monster, magic trap, or alarm is attached to this cashbox.",
-                "CONTENTS AND CONSEQUENCES: 500 gp in coins, approximately 10 lb. Taking it is optional and does not change whether Elowen is rescued; missing money can become evidence in a subsequent Crown investigation if discovered. The cashbox stays in the desk unless an NPC or PC moves it in play."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Release, Escape and Investigation",
+              "name": "ARCHIVE — Release, Escape and Investigation",
               "entries": [
                 "SESSION 6: All workers and Pepper remain confined. None of the locked worker groups has been freed. No guard patrol is active. Jaroood does not send out his defenders in response to noise; they stay with him in Room 19.",
                 "Once a worker-room door opens, its occupants run toward accessible exterior doors on their own: Room 9 (4), 10 (4), 17 (5), 18 (4). Elowen is the eighteenth. Guards may catch individuals but are forbidden to kill worker assets.",
